@@ -30,49 +30,49 @@ Many thanks to @Cuman
 @LillianWho @成雙酱 @嘴上云 @Klaas @Thinkbond @Rainbell129(AKA Lavi) @awyugan @GeoffreyOuO (WooYoo~~~) @锋华 @CZ-15/YZ-10 */
 
 /* @settings
-name: 🥑Blue Topaz Theme
+name: 🥑Blue Topaz 繁體中文主題
 id: blue-topaz-theme
 settings:
   -
     id: attension
     title: Attention！Due to obsidian's policy of not being able to use online or local vault images, However, the option to customise the settings and fill in the url is currently supported.
-    title.zh: 注意！由于obsidian的政策，主题无法使用在线或本地库里的图片，相关内置图片选项已删除，需要显示背景图片请自行设置url。
+    title.zh: 注意！由於obsidian的政策，主题無法使用線上或本機库裡的圖片，相關內建圖片選項已刪除，需要顯示背景圖片請自行設定url。
     type: heading
     level: 1
     collapsed: false
   -
     id: background-settings
     title: 1. General settings
-    title.zh: 1. 整体性设置
+    title.zh: 1. 整體性設定
     type: heading
     level: 1
     collapsed: false
   -
     id: color-settings
     title: 1.1 Color scheme
-    title.zh: 1.1 整体配色
+    title.zh: 1.1 整體配色
     type: heading
     level: 2
     collapsed: true
   -
     id: color-scheme-options
     title: Color palette (from Topaz Community)
-    title.zh: 整体配色选择 (由Topaz社区贡献)
+    title.zh: 整體配色選擇 (由Topaz社區贡献)
     type: class-select
     allowEmpty: false
     default: color-scheme-options-default
     options:
       -
-        label: Default
+        label: 預設
         value: color-scheme-options-default
       -
-        label: Avocado
+        label: 酪梨綠
         value: color-scheme-options-avocado-topaz
       -
-        label: Monochrome
+        label: 單色
         value: color-scheme-options-monochrome-topaz
       -
-        label: Pink
+        label: 粉紅
         value: color-scheme-options-pink-topaz
       -
         label: Topaz-Nord
@@ -107,22 +107,22 @@ settings:
   -
     id: disable-auto-hide-header
     title:  Disable auto hide header
-    title.zh: 禁用自动隐藏头部
+    title.zh: 停用自動隱藏標題列
     type: class-toggle
     default: false
   -
     id: color-magic
     title: Color of Rubik's cube palette
     title.zh: 魔方配色
-    description.zh: 当整体配色为【魔方】时生效
+    description.zh: 當整體配色為【魔方】時生效
     type: heading
     level: 3
     collapsed: true
   -
     id: magic-main-color
     title: Main color
-    title.zh: 主题色
-    description.zh: 主题色主要作用于标题，字体，列表等主色调，建议用对比度强，不易疲劳的色系。如果想单独调整个别类目请在2.1中继续细调。
+    title.zh: 主題色
+    description.zh: 主題色主要作用於標題，字型，清單等主色調，建議用對比度強，不易疲勞的色系。如果想單獨調整個別項目請在2.1中繼續微調。
     type: variable-themed-color
     opacity: true
     format: hex
@@ -131,8 +131,8 @@ settings:
   -
     id: magic-low-color
     title: Low contrast color
-    title.zh: 浅色
-    description.zh: 浅色主要作用于各类触发背景底色，建议用不影响阅读的背景色系。
+    title.zh: 淺色
+    description.zh: 淺色主要作用於各類觸發背景底色，建議用不影響閱讀的背景色系。
     type: variable-themed-color
     opacity: true
     format: hex
@@ -142,7 +142,7 @@ settings:
     id: magic-deep-color
     title: Deep color
     title.zh: 深色
-    description.zh: 深色主要作用于主题强调色系，用在各种控件，提示等使用，建议用浅色相关的醒目色系。
+    description.zh: 深色主要作用於主题強调色系，用在各種控制項，提示等使用，建議用淺色相關的醒目色系。
     type: variable-themed-color
     opacity: true
     format: hex
@@ -151,28 +151,28 @@ settings:
   -
     id: background-settings-images
     title: 1.2 Background images
-    title.zh: 1.2 背景设置
+    title.zh: 1.2 背景設定
     type: heading
     level: 2
     collapsed: true
   -
     id: background-settings-workplace
     title: 1.2.1 Workplace background image
-    title.zh: 1.2.1 工作页面背景
+    title.zh: 1.2.1 工作區頁面背景
     type: heading
     level: 3
     collapsed: true
   -
     id: background-settings-workplace-background-image
     title: Activate image background
-    title.zh: 开启背景
+    title.zh: 啟用背景
     type: class-toggle
     default: false
     addCommand: true
   -
     id: bt-background-split-container
     title: Side split container background color
-    title.zh: 侧边分栏背景颜色
+    title.zh: 側邊分欄背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -186,25 +186,25 @@ settings:
     default: background-settings-workplace-theme-light-in-the-note
     options:
       -
-        label: Blue Mountain
+        label: 藍色山巒
         value: background-settings-workplace-theme-light-blue-mountain
       -
-        label: Note
+        label: 筆記
         value: background-settings-workplace-theme-light-in-the-note
       -
-        label: Waves
+        label: 波浪
         value: background-settings-workplace-waves-light
       -
-        label: Animating waves
+        label: 動態波浪
         value: background-settings-workplace-waves2-light
       -
-        label: Custom
+        label: 自訂
         value: background-settings-workplace-theme-light-custom-option
   -
     id: background-settings-workplace-theme-light-custom
     title: Custom theme light (url)
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置在线图片。 
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定線上圖片。 
     type: variable-text
     default: none
   -
@@ -215,28 +215,28 @@ settings:
     default: background-settings-workplace-theme-dark-in-the-sky
     options:
       -
-        label: Night sky
+        label: 夜空
         value: background-settings-workplace-theme-dark-night-sky
       -
-        label: Dark sky
+        label: 深色天空
         value: background-settings-workplace-theme-dark-dark-sky
       -
-        label: In the sky
+        label: 天空
         value: background-settings-workplace-theme-dark-in-the-sky
       -
-        label: Waves
+        label: 波浪
         value: background-settings-workplace-waves
       -
-        label: Animating waves
+        label: 動態波浪
         value: background-settings-workplace-waves2
       -
-        label: Custom
+        label: 自訂
         value: background-settings-workplace-theme-dark-custom-option
   -
     id: background-settings-workplace-theme-dark-custom
     title: Custom theme dark (url)
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置网络图片。
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定網路圖片。
     type: variable-text
     default: none
   -
@@ -244,7 +244,7 @@ settings:
     title: Blur radius
     title.zh: 模糊程度
     description: To adjust the radius of blur
-    description.zh: 调整背景壁纸模糊程度
+    description.zh: 調整背景桌布模糊程度
     type: variable-number-slider
     default: 10
     format: px
@@ -254,9 +254,9 @@ settings:
   -
     id: brightness-4-bg
     title: Brightness of image
-    title.zh: 图片亮度
+    title.zh: 圖片亮度
     description: To adjust the brightness
-    description.zh: 调整背景壁纸亮度
+    description.zh: 調整背景桌布亮度
     type: variable-number-slider
     default: 0.9
     min: 0.3
@@ -265,9 +265,9 @@ settings:
   -
     id: saturate-4-bg
     title: Saturation of image
-    title.zh: 图片饱和度
+    title.zh: 圖片飽和度
     description: To adjust the saturation
-    description.zh: 调整背景壁纸饱和度
+    description.zh: 調整背景桌布飽和度
     type: variable-number-slider
     default: 1
     min: 0
@@ -276,8 +276,8 @@ settings:
   -
     id: background-waves-color
     title: Waves color
-    title.zh: 波浪背景颜色
-    description.zh: 当背景色选择为waves时起作用。
+    title.zh: 波浪背景顏色
+    description.zh: 當背景色選擇為waves時時生效。
     type: variable-themed-color
     opacity: true
     format: hex
@@ -286,49 +286,49 @@ settings:
   -
     id: background-settings-workplace-random
     title: Random background
-    title.zh: 随机背景
+    title.zh: 隨機背景
     description: Images will be refreshed when Obsidian launches; Internet required
-    description.zh: 图片在Obsidian打开时刷新；需要联网
+    description.zh: 圖片在Obsidian開啟時重新整理；需要網路連線
     type: class-toggle
     default: false
   -
     id: background-settings-markdown-page
     title: 1.2.2 Note page background image
-    title.zh: 1.2.2 笔记背景
+    title.zh: 1.2.2 筆記背景
     type: heading
     level: 3
     collapsed: true
   -
     id: background-image-settings-switch
     title: Toggle note background image
-    title.zh: 开启笔记背景
+    title.zh: 啟用筆記背景
     type: class-toggle
     default: false
     addCommand: true
   -
     id: toggle-nonoverlapping-bg
     title: Activate non-overlapping note background when toggling workplace background
-    title.zh: 笔记背景和工作页面背景不重叠
+    title.zh: 筆記背景和工作區頁面背景不重叠
     type: class-toggle
     default: false
   -
     id: background-image-settings-markdown-page-options
     title: Choose image set
-    title.zh: 选择背景
+    title.zh: 選擇背景
     type: class-select
     allowEmpty: false
     default: background-image-settings-markdown-page-transparent
     options:
       -
-        label: Transparent
+        label: 透明
         value: background-image-settings-markdown-page-transparent
       -
-        label: Custom
+        label: 自訂
         value: background-image-settings-markdown-page-custom
   -
     id: bg-markdown-page-opacity-cp
     title: Opacity
-    title.zh: 笔记背景透明度
+    title.zh: 筆記背景透明度
     type: variable-number-slider
     default: 0.25
     min: 0
@@ -337,8 +337,8 @@ settings:
   -
     id: custom-markdown-page-background-color
     title: custom markdown page background color
-    title.zh: 自定义笔记背景颜色
-    description.zh: 当背景色选择为custom时起作用。
+    title.zh: 自訂筆記背景顏色
+    description.zh: 當背景色選擇為custom時時生效。
     type: variable-themed-color
     opacity: true
     format: hex
@@ -348,27 +348,27 @@ settings:
     id: background-markdown-page-theme-light-custom
     title: Custom image (Light mode)
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置网络图片。
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定網路圖片。
     type: variable-text
     default: none
   -
     id: background-markdown-page-theme-dark-custom
     title: Custom image (Dark mode)
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置网络图片。
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定網路圖片。
     type: variable-text
     default: none
 
   -
     id: background-notebook-liked-switch
     title: Toggle notebook-liked background
-    title.zh: 开启笔记网格背景
+    title.zh: 啟用筆記網格背景
     type: class-toggle
     default: false
   -
     id: notebook-liked-markdown-page-options
     title: Notebook-liked background
-    title.zh: 类笔记背景
+    title.zh: 類筆記背景
     type: class-select
     allowEmpty: false
     default: notebook-liked-markdown-page-grid-notebook-1
@@ -377,19 +377,19 @@ settings:
         label: Grid notebook 1 (@CZ-15/YZ-10)
         value: notebook-liked-markdown-page-grid-notebook-1
       -
-        label: Grid notebook 2
+        label: 方格筆記本 2
         value: notebook-liked-markdown-page-grid-notebook-2
       -
-        label: Dotted notebook 1
+        label: 點狀筆記本 1
         value: notebook-liked-markdown-page-dotted-notebook-1
       -
-        label: Dotted notebook 2
+        label: 點狀筆記本 2
         value: notebook-liked-markdown-page-dotted-notebook-2
       -
-        label: Stripe notebook 1
+        label: 條紋筆記本 1
         value: notebook-liked-markdown-page-stripe-notebook-1
       -
-        label: Stripe notebook 2
+        label: 條紋筆記本 2
         value: notebook-liked-markdown-page-stripe-notebook-2
   -
     id: toggle-fixed-pattern
@@ -400,14 +400,14 @@ settings:
   -
     id: notebook-liked-background-settings
     title: 1.2.2.1 Notebook-liked background options
-    title.zh: 1.2.2.1 类笔记样式背景设置
+    title.zh: 1.2.2.1 類筆記样式背景設定
     type: heading
     level: 4
     collapsed: false
   -
     id: toggle-split-note-background
     title: Toggle background of split pane
-    title.zh: 取消侧边栏类笔记背景
+    title.zh: 取消側邊欄類筆記背景
     type: class-toggle
     default: false
   -
@@ -460,33 +460,33 @@ settings:
   -
     id: background-image-settings-command-palette-switch
     title: Toggle images of command palette
-    title.zh: 开启命令面板背景
+    title.zh: 啟用命令面板背景
     type: class-toggle
     default: false
   -
     id: background-image-settings-command-palette-same-as-workplace
     title: Same background as workplace's
-    title.zh: 与工作页面背景保持一致
+    title.zh: 與工作區頁面背景保持一致
     type: class-toggle
     default: false
   -
     id: background-image-settings-command-palette-custom
     title: Custom background image
-    title.zh: 自定义图片
+    title.zh: 自訂圖片
     type: class-toggle
     default: false
   -
     id: background-command-palette-theme-light-custom
     title: Custom theme (light, url)
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置网络图片。
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定網路圖片。
     type: variable-text
     default: none
   -
     id: background-command-palette-theme-dark-custom
     title: Custom theme (dark, url)
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置网络图片。
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定網路圖片。
     type: variable-text
     default: none
   -
@@ -494,7 +494,7 @@ settings:
     title: Blur radius
     title.zh: 模糊程度
     description: To adjust the radius of blur
-    description.zh: 调整背景壁纸模糊程度
+    description.zh: 調整背景桌布模糊程度
     type: variable-number-slider
     default: 10
     format: px
@@ -504,9 +504,9 @@ settings:
   -
     id: brightness-4-bg-cp
     title: Brightness
-    title.zh: 图片亮度
+    title.zh: 圖片亮度
     description: To adjust the brightness
-    description.zh: 调整背景壁纸亮度
+    description.zh: 調整背景桌布亮度
     type: variable-number-slider
     default: 0.9
     min: 0.3
@@ -515,9 +515,9 @@ settings:
   -
     id: saturate-4-bg-cp
     title: Saturation
-    title.zh: 图片饱和度
+    title.zh: 圖片飽和度
     description: To adjust the saturation
-    description.zh: 调整背景壁纸饱和度
+    description.zh: 調整背景桌布飽和度
     type: variable-number-slider
     default: 1
     min: 0
@@ -535,14 +535,14 @@ settings:
   -
     id: background-settings-file-explorer
     title: 1.2.4 File explorer background
-    title.zh: 1.2.4 文件栏背景
+    title.zh: 1.2.4 檔案欄背景
     type: heading
     level: 3
     collapsed: true
   -
     id: toggle-bg-panel-page
     title: Toggle background image
-    title.zh: 激活文件栏背景
+    title.zh: 激活檔案欄背景
     type: class-toggle
     default: false
   -
@@ -557,43 +557,43 @@ settings:
   -
     id: bg-panel-page-option
     title: Image picking (Light mode)
-    title.zh: 图片选择 (Light mode)
+    title.zh: 圖片選擇 (Light mode)
     type: class-select
     allowEmpty: false
     default: panel-page-bg-theme-light-wall
     options:
       -
-        label: Wall
+        label: 牆面
         value: panel-page-bg-theme-light-wall
       -
-        label: Custom
+        label: 自訂
         value: panel-page-bg-theme-light-custom
   -
     id: background-panel-page-theme-light-custom
     title: Custom image (Light mode)
     description: Customise the background image. Use the format in the Default below for an Online image.
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置网络图片。
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定網路圖片。
     type: variable-text
     default: none
   -
     id: bg-panel-page-option-dark
     title: Image picking (Dark mode)
-    title.zh: 图片选择 (Dark mode)
+    title.zh: 圖片選擇 (Dark mode)
     type: class-select
     allowEmpty: false
     default: panel-page-bg-theme-dark-plant
     options:
       -
-        label: Plant
+        label: 植物
         value: panel-page-bg-theme-dark-plant
       -
-        label: Custom
+        label: 自訂
         value: panel-page-bg-theme-dark-custom
   -
     id: background-panel-page-theme-dark-custom
     title: Custom image (Dark mode)
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置网络图片。
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定網路圖片。
     type: variable-text
     default: none
   -
@@ -606,70 +606,70 @@ settings:
   -
     id: left-ribbon-style
     title: Left ribbon styles
-    title.zh: 左工具栏样式选择
+    title.zh: 左工具欄样式選擇
     type: class-select
     allowEmpty: false
     default: default-left-ribbon-style
     options:
       -
-        label: Fixed
+        label: 固定
         value: default-left-ribbon-style
       -
-        label: Hide to left
+        label: 向左隱藏
         value: hide-left-ribbon
       -
-        label: Hide to the left retention drawer
+        label: 向左隱藏並保留抽屜
         value: hide-left-ribbon-retention-drawer
       -
-        label: Bubble
+        label: 氣泡
         value: bt-bubble-ribbon
       -
-        label: Bubble, hide to left
+        label: 氣泡（向左隱藏）
         value: bt-bubble-ribbon-hide-left
   -
     id: search-bar-style-option
     title: Search bar style
-    title.zh: 文件内搜索栏位置
+    title.zh: 檔案內搜索欄位置
     type: class-select
     allowEmpty: false
     default: default-search-bar
     options:
       -
-        label: Default
+        label: 預設
         value: default-search-bar
       -
-        label: Bottom
+        label: 底部
         value: bt-search-bar-bottom
   -
     id: bt-status-on
     title: Fullwidth status bar
-    title.zh: 开启全宽状态栏
+    title.zh: 啟用全寬状态欄
     type: class-toggle
     default: false
   -
     id: scrollbar-style-option
     title: Scrollbar style
-    title.zh: 滚动条样式
+    title.zh: 滚動條样式
     type: class-select
     allowEmpty: false
     default: default-scrollbar
     options:
       -
-        label: Default
+        label: 預設
         value: default-scrollbar
       -
         label: Hovering (adapted from @subframe7536's css snippet)
         value: hover-scrollbars
       -
-        label: Remove Scrollbar
+        label: 移除捲軸
         value: remove-scrollbars
       -
-        label: Obsidian default
+        label: Obsidian 預設
         value: native-scrollbars
   -
     id: scrollbar-thumb-bg
     title: Scrollbar thumb background
-    title.zh: 滚动条滑块颜色
+    title.zh: 滚動條滑块顏色
     type: variable-themed-color
     opacity: false
     format: hex
@@ -678,7 +678,7 @@ settings:
   -
     id: scrollbar-active-thumb-bg
     title: Scrollbar thumb background (Active)
-    title.zh: 滚动条滑块颜色 （选择时）
+    title.zh: 滚動條滑块顏色 （選擇時）
     type: variable-themed-color
     opacity: false
     format: hex
@@ -687,51 +687,51 @@ settings:
   -
     id: view-button-front
     title: The view status button is placed in front of the header
-    title.zh: 视图切换按钮放置在文章标题前面
+    title.zh: 视圖切換按钮放置在文章標題前面
     type: class-toggle
     default: false
   -
     id: tab-title-bar-position
     title: The tab title bar positioned to the left
-    title.zh: Tab 导航栏位置放置左侧
+    title.zh: Tab 导航欄位置放置左側
     type: class-toggle
     default: false
   -
     id: toggle-divider-lines
     title: Toggle non-divided-line style
-    title.zh: 无分割线样式
+    title.zh: 无分割線样式
     type: class-toggle
     default: false
   -
     id: toggle-header-bottom-line
     title: Toggle non-divided-line header box
-    title.zh: 无分割线文件标题框
+    title.zh: 无分割線檔案標題框
     type: class-toggle
     default: false
   -
     id: layout-style-options
     title: Layout styles
-    title.zh: 界面布局样式选择
+    title.zh: 界面布局样式選擇
     type: class-select
     allowEmpty: false
     default: layout-style-options-default
     options:
       -
-        label: Default
+        label: 預設
         value: layout-style-options-default
       -
-        label: Rectangle
+        label: 矩形
         value: layout-style-options-rectangle
       -
         label: Asymmetric Style of Split Panes
         value: asymmetric-split-left
       -
-        label: Bubble
+        label: 氣泡
         value: bt-bubble-layout
   -
     id: bt-bubble-settings
     title: 1.3.1 Bubble settings
-    title.zh: 1.3.1 Bubble设置
+    title.zh: 1.3.1 Bubble設定
     type: heading
     level: 3
     collapsed: false
@@ -761,14 +761,14 @@ settings:
   -
     id: detail-settings
     title: 2. Detail settings
-    title.zh: 2. 细节设置
+    title.zh: 2. 细节設定
     type: heading
     level: 1
     collapsed: false
   -
     id: detail-color-settings
     title: 2.1 Color settings
-    title.zh: 2.1 颜色设置
+    title.zh: 2.1 顏色設定
     type: heading
     level: 2
     collapsed: true
@@ -783,7 +783,7 @@ settings:
   -
     id: background-color-settings
     title: 2.1.1 Background colors
-    title.zh: 2.1.1 背景颜色设置
+    title.zh: 2.1.1 背景顏色設定
     type: heading
     level: 3
     collapsed: true
@@ -834,14 +834,14 @@ settings:
   -
     id: accent-color-settings
     title: 2.1.2 Theme colors
-    title.zh: 2.1.2 主题色设置
+    title.zh: 2.1.2 主題色設定
     type: heading
     level: 3
     collapsed: true
   -
     id: interactive-accent
     title: Theme color
-    title.zh: 主题色
+    title.zh: 主題色
     description: interactive-accent
     type: variable-themed-color
     opacity: true
@@ -851,14 +851,14 @@ settings:
   -
     id: other-color-settings
     title: 2.1.3 Other colors
-    title.zh: 2.1.3 其他颜色
+    title.zh: 2.1.3 其他顏色
     type: heading
     level: 3
     collapsed: true
   -
     id: accent-strong
     title: Bold type color
-    title.zh: 加粗颜色
+    title.zh: 加粗顏色
     description: --accent-strong
     type: variable-themed-color
     opacity: true
@@ -868,7 +868,7 @@ settings:
   -
     id: accent-em
     title: Italic type color
-    title.zh: 斜体颜色
+    title.zh: 斜体顏色
     description: --accent-em
     type: variable-themed-color
     opacity: true
@@ -878,7 +878,7 @@ settings:
   -
     id: strong-em-color-1
     title: Bold italic color 1
-    title.zh: 加粗斜体颜色 1
+    title.zh: 加粗斜体顏色 1
     description: --strong-em-color-1
     type: variable-themed-color
     opacity: true
@@ -888,7 +888,7 @@ settings:
   -
     id: strong-em-color-2
     title: Bold italic color 2
-    title.zh: 加粗斜体颜色 2
+    title.zh: 加粗斜体顏色 2
     description: --strong-em-color-2
     type: variable-themed-color
     opacity: true
@@ -898,7 +898,7 @@ settings:
   -
     id: mjx-inline-math-color
     title: Color of mathematical expressions (inline $x=0$)
-    title.zh: 数学表达式颜色(行内 $x=0$)
+    title.zh: 數学表达式顏色(行內 $x=0$)
     type: variable-themed-color
     description: --mjx-inline-math-color
     opacity: true
@@ -908,7 +908,7 @@ settings:
   -
     id: mjx-math-color
     title: Color of mathematical expressions ($$x=0$$)
-    title.zh: 数学表达式颜色($$x=0$$)
+    title.zh: 數学表达式顏色($$x=0$$)
     description: --mjx-math-color
     type: variable-themed-color
     opacity: true
@@ -918,7 +918,7 @@ settings:
   -
     id: background-leaf-resize-handle
     title: Color of leaf resize handle
-    title.zh: 页面大小调整条颜色
+    title.zh: 頁面大小調整條顏色
     description: --background-leaf-resize-handle
     type: variable-themed-color
     opacity: true
@@ -928,7 +928,7 @@ settings:
   -
     id: search-result-file-matched-bg
     title: File search result highlight color
-    title.zh: 文件搜索结果高亮
+    title.zh: 檔案搜索结果高亮
     description: --search-result-file-matched-bg
     type: variable-themed-color
     opacity: true
@@ -948,7 +948,7 @@ settings:
   -
     id: text-selection
     title: Text selection background
-    title.zh: 鼠标划选文字背景
+    title.zh: 鼠標划選文字背景
     description: --text-selection
     type: variable-themed-color
     opacity: true
@@ -958,13 +958,13 @@ settings:
   -
     id: remove-selectionbackground
     title: Toggle selection background (Non-text part)
-    title.zh: 还原鼠标划选时非文字部分背景颜色
+    title.zh: 还原鼠標划選時非文字部分背景顏色
     type: class-toggle
     default: false
   -
     id: status-bar-bg
     title: Status bar background
-    title.zh: 状态栏颜色
+    title.zh: 状态欄顏色
     description: --status-bar-bg
     type: variable-themed-color
     opacity: true
@@ -974,7 +974,7 @@ settings:
   -
     id: status-bar-text-color
     title: Status bar text color
-    title.zh: 状态栏文字颜色
+    title.zh: 状态欄文字顏色
     description: --status-bar-text-color
     type: variable-themed-color
     opacity: true
@@ -984,7 +984,7 @@ settings:
   -
     id: icon-color-focused
     title: Focused icon color
-    title.zh: 激活按钮的图标颜色
+    title.zh: 激活按钮的圖標顏色
     description: --icon-color-focused
     type: variable-themed-color
     opacity: true
@@ -1010,14 +1010,14 @@ settings:
   -
     id: graph-view-color-settings
     title: 2.1.4 Graph-view colors
-    title.zh: 2.1.4 图谱颜色
+    title.zh: 2.1.4 圖谱顏色
     type: heading
     level: 3
     collapsed: true
   -
     id: graph-canvas-bg
     title: Graph-view canvas background
-    title.zh: 图谱背景颜色
+    title.zh: 圖谱背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1026,7 +1026,7 @@ settings:
   -
     id: graph-text-color
     title: Graph-view text color
-    title.zh: 图谱文字颜色
+    title.zh: 圖谱文字顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1035,7 +1035,7 @@ settings:
   -
     id: graph-line
     title: Graph-view line color
-    title.zh: 图谱线条颜色
+    title.zh: 圖谱線條顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1044,7 +1044,7 @@ settings:
   -
     id: graph-line-fill-highlight
     title: Graph-view line highlight color (Hovering)
-    title.zh: 图谱线条激活颜色（鼠标悬浮）
+    title.zh: 圖谱線條激活顏色（鼠標悬浮）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1053,7 +1053,7 @@ settings:
   -
     id: graph-arrow
     title: Graph-view arrow color
-    title.zh: 图谱箭头颜色
+    title.zh: 圖谱箭头顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1062,7 +1062,7 @@ settings:
   -
     id: graph-circle-outline
     title: Graph-view circle outline color
-    title.zh: 图谱圆点轮廓颜色
+    title.zh: 圖谱圆点轮廓顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1071,7 +1071,7 @@ settings:
   -
     id: graph-circle
     title: Graph-view normal circle color
-    title.zh: 图谱圆点颜色（默认）
+    title.zh: 圖谱圆点顏色（預設）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1080,7 +1080,7 @@ settings:
   -
     id: graph-tag
     title: Graph-view circle color (Tag)
-    title.zh: 图谱圆点颜色（标签）
+    title.zh: 圖谱圆点顏色（標籤）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1089,7 +1089,7 @@ settings:
   -
     id: graph-unresolved
     title: Graph-view circle color (Unresolved)
-    title.zh: 图谱圆点颜色（未创建）
+    title.zh: 圖谱圆点顏色（未创建）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1098,7 +1098,7 @@ settings:
   -
     id: graph-attach
     title: Graph-view circle color (Attachment)
-    title.zh: 图谱圆点颜色（附件）
+    title.zh: 圖谱圆点顏色（附件）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1107,7 +1107,7 @@ settings:
   -
     id: graph-control-bg
     title: Graph-view settings background color
-    title.zh: 图谱设置面板背景颜色
+    title.zh: 圖谱設定面板背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1116,7 +1116,7 @@ settings:
   -
     id: graph-circle-fill-highlight
     title: Graph-view circle highlight color (Hovering)
-    title.zh: 图谱圆点激活颜色（鼠标悬浮）
+    title.zh: 圖谱圆点激活顏色（鼠標悬浮）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1132,52 +1132,52 @@ settings:
   -
     id: font-family-settings
     title: 2.2.1 Font family
-    title.zh: 2.2.1 字体设置
+    title.zh: 2.2.1 字型設定
     type: heading
     level: 3
     collapsed: true
   -
     id: font-family-change-to-default
     title: Use Obsidian default font family
-    title.zh: 使用Obsidian默认字体
+    title.zh: 使用Obsidian預設字型
     type: class-toggle
     default: false
   -
     id: font-text-theme
     title: Main font
-    title.zh: 主体字体
+    title.zh: 主体字型
     description: Fonts except from the code texts
-    description.zh: 除代码框外字体
+    description.zh: 除代码框外字型
     type: variable-text
     default: "Bookerly,'Inter', 'Segoe UI','霞鹜文楷 GB', 'LXGW WenKai', 'Segoe UI Emoji',var(--font-interface)"
   -
     id: font-family-folder-file-title
     title: Folder & file title
-    title.zh: 文件栏字体
+    title.zh: 檔案欄字型
     type: variable-text
     default: "Arlrdbd, 'Source Han Sans', 'Noto Sans CJK', 'Source Sans Pro', 'Segoe UI Emoji', sans-serif"
   -
     id: font-monospace-theme
     title: Codebox
-    title.zh: 代码框字体
+    title.zh: 代码框字型
     type: variable-text
     default: "'JetBrains Mono', Consolas, Monaco, '等距更纱黑体 SC', 'Source Han Mono', 'Microsoft Yahei Mono', 'Segoe UI Emoji', 'Microsoft YaHei', 'Source Code Pro', monospace"
   -
     id: font-family-inline-code
     title: Inline code
-    title.zh: 行内代码字体
+    title.zh: 行內代码字型
     type: variable-text
     default: var(--font-monospace-override), var(--font-monospace-theme)
   -
     id: font-family-tag
     title: Tag
-    title.zh: 标签字体
+    title.zh: 標籤字型
     type: variable-text
     default: "Bookerly, 'Microsoft YaHei', STzhongsong, STSong, 'Segoe UI Emoji', Serif"
   -
     id: font-family-strong
     title: Bold text
-    title.zh: 加粗文字字体
+    title.zh: 加粗文字字型
     type: variable-text
     default: "Bookerly,'Inter', 'Segoe UI', 'LXGW WenKai Screen', 'LXGW WenKai Screen R', '霞鹜文楷 GB', 'LXGW WenKai', 'Segoe UI Emoji', var(--font-interface)"
   -
@@ -1190,7 +1190,7 @@ settings:
   -
     id: font-family-em
     title: Italic text
-    title.zh: 斜体文字字体
+    title.zh: 斜体文字字型
     type: variable-text
     default: "var(--font-text-theme)"
   -
@@ -1203,13 +1203,13 @@ settings:
   -
     id: font-family-vault
     title: Vault name
-    title.zh: 库名字体
+    title.zh: 库名字型
     type: variable-text
     default: "'Lucida Handwriting', 'Segoe UI Emoji'"
   -
     id: font-size-settings
     title: 2.2.2 Font size
-    title.zh: 2.2.2 字体大小
+    title.zh: 2.2.2 字型大小
     type: heading
     level: 3
     collapsed: true
@@ -1222,64 +1222,64 @@ settings:
   -
     id: font-size-file-header-title
     title: File Header (NOT for Sliding Pane plugin)
-    title.zh: 文件抬头标题 (非Sliding Pane plugin)
+    title.zh: 檔案抬头標題 (非Sliding Pane plugin)
     type: variable-text
     default: 0.9375em
   -
     id: font-size-folder-and-file
     title: Folder and file
-    title.zh: 左侧边栏文件字体大小
+    title.zh: 左側邊欄檔案字型大小
     type: variable-text
     default: 0.85em
   -
     id: font-size-outline
     title: Outline font size
-    title.zh: 大纲字体大小
+    title.zh: 大纲字型大小
     type: variable-text
     default: 13px
   -
     id: font-size-code
     title: Codeblock
-    title.zh: 代码框字体大小
+    title.zh: 代码框字型大小
     type: variable-text
     default: 0.825em
   -
     id: font-size-latex
     title: Mathematical expressions
-    title.zh: 数学公式字体大小
+    title.zh: 數学公式字型大小
     type: variable-text
     default: 1em
   -
     id: header-settings
     title: 2.2.3 Headers
-    title.zh: 2.2.3 文内标题（H1-H6）
+    title.zh: 2.2.3 文內標題（H1-H6）
     type: heading
     level: 3
     collapsed: true
   -
     id: clutter-free-headings
     title: Clutter free headings
-    title.zh: 编辑状态使用H1 H2 替代「#」(显示标题级别)
+    title.zh: 编辑状态使用H1 H2 替代「#」(顯示標題級别)
     description: Adapted from https://github.com/deathau/obsidian-snippets/blob/main/clutter-free-headings.css
     type: class-toggle
     default: false
   -
     id: funny-header-anim
     title: Funny header animation in live preview
-    title.zh: 编辑模式标题动画
+    title.zh: 编辑模式標題動畫
     description: Adapted from https://cdn.discordapp.com/attachments/702656734631821413/1007258862606352424/FunnyHeaderAnimLP.css @sailKite
     type: class-toggle
     default: false
   -
     id: remove-heading-indicator
     title: Remove H1-H6 Indicators before headings when hovering
-    title.zh: 移除鼠标悬浮时标题前的H1-H6
+    title.zh: 移除鼠標悬浮時標題前的H1-H6
     type: class-toggle
     default: false
   -
     id: retain-header-color
     title: Retain header color
-    title.zh: 保留标题颜色
+    title.zh: 保留標題顏色
     description: Retain original color of headers when using italic, bold or bold italic within headers
     type: class-toggle
     default: false
@@ -1292,7 +1292,7 @@ settings:
   -
     id: print-h1-color
     title: Header 1 color
-    title.zh: 标题 1 颜色
+    title.zh: 標題 1 顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1301,40 +1301,40 @@ settings:
   -
     id: h1-size
     title: Header 1 size
-    title.zh: 标题 1 字体大小
+    title.zh: 標題 1 字型大小
     type: variable-text
     default: 1.5625em
   -
     id: h1-font
     title: Header 1 font family
-    title.zh: 标题 1 字体
+    title.zh: 標題 1 字型
     description: eg：var(--font-text-override),"Microsoft YaHei"
-    description.zh: 填入var(--font-text-override)调用Ob字体设置，填入"Microsoft YaHei" 为指定具体字体名称
+    description.zh: 填入var(--font-text-override)调用Ob字型設定，填入"Microsoft YaHei" 為指定具体字型名称
     type: variable-text
     default: ""
   -
     id: h1-toggle-underline
     title: Toggle h1 underline
-    title.zh: 开启h1下划线
+    title.zh: 啟用h1下划線
     type: class-toggle
     default: false
   -
     id: h1-underline-width
     title: Header 1 underline width
-    title.zh: 下划线宽度
+    title.zh: 下划線寬度
     type: variable-text
     default: 2px
   -
     id: h1-underline-style
     title: Header 1 underline style
-    title.zh: 标题 1 下划线样式
+    title.zh: 標題 1 下划線样式
     description: solid, double, dotted, dashed, groove, ridge
     type: variable-text
     default: solid
   -
     id: h1-underline-color
     title: Header 1 underline color
-    title.zh: 标题 1 下划线颜色
+    title.zh: 標題 1 下划線顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1343,13 +1343,13 @@ settings:
   -
     id: h1-toggle-short-underline
     title: Toggle h1 underline (Shorter)
-    title.zh: 开启h1下划线 （短线）
+    title.zh: 啟用h1下划線 （短線）
     type: class-toggle
     default: false
   -
     id: header-1-background
     title: Toggle h1 Background
-    title.zh: 开启h1背景颜色
+    title.zh: 啟用h1背景顏色
     type: class-toggle
     default: false
   -
@@ -1368,7 +1368,7 @@ settings:
   -
     id: h1-line-height
     title: Header 1 line height
-    title.zh: 标题 1 行高
+    title.zh: 標題 1 行高
     type: variable-number
     default: 1.5
   -
@@ -1383,10 +1383,10 @@ settings:
         label: Default (Left/Start)
         value: h1-text-align-start
       -
-        label: Center
+        label: 置中
         value: h1-text-align-center
       -
-        label: Right/End
+        label: 靠右／結尾
         value: h1-text-align-end
   -
     id: h2-settings
@@ -1405,40 +1405,40 @@ settings:
   -
     id: h2-size
     title: Header 2 size
-    title.zh: 标题 2 字体大小
+    title.zh: 標題 2 字型大小
     type: variable-text
     default: 1.4375em
   -
     id: h2-font
     title: Header 2 font family
-    title.zh: 标题 2 字体
+    title.zh: 標題 2 字型
     description: eg：var(--font-text-override),"Microsoft YaHei"
-    description.zh: 填入var(--font-text-override)调用Ob字体设置，填入"Microsoft YaHei" 为指定具体字体名称
+    description.zh: 填入var(--font-text-override)调用Ob字型設定，填入"Microsoft YaHei" 為指定具体字型名称
     type: variable-text
     default: ""
   -
     id: h2-toggle-underline
     title: toggle h2 underline
-    title.zh: 开启h2下划线
+    title.zh: 啟用h2下划線
     type: class-toggle
     default: false
   -
     id: h2-underline-width
     title: Header 2 underline width
-    title.zh: 下划线宽度
+    title.zh: 下划線寬度
     type: variable-text
     default: 1px
   -
     id: h2-underline-style
     title: Header 2 underline style
-    title.zh: 标题 2 下划线样式
+    title.zh: 標題 2 下划線样式
     description: solid, double, dotted, dashed, groove, ridge
     type: variable-text
     default: solid
   -
     id: h2-underline-color
     title: Header 2 underline color
-    title.zh: 标题 2 下划线颜色
+    title.zh: 標題 2 下划線顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1447,19 +1447,19 @@ settings:
   -
     id: h2-toggle-short-underline
     title: Toggle h2 underline (Shorter)
-    title.zh: 开启h2下划线 （短线）
+    title.zh: 啟用h2下划線 （短線）
     type: class-toggle
     default: false
   -
     id: header-2-background
     title: Toggle h2 background
-    title.zh: 开启h2背景颜色
+    title.zh: 啟用h2背景顏色
     type: class-toggle
     default: false
   -
     id: h2-bg-color
     title: h2 background color
-    title.zh: 标题 2 背景颜色
+    title.zh: 標題 2 背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1468,13 +1468,13 @@ settings:
   -
     id: h2-weight
     title: h2 font weight
-    title.zh: 标题 2 字重
+    title.zh: 標題 2 字重
     type: variable-text
     default: bold
   -
     id: h2-line-height
     title: Header 2 line height
-    title.zh: 标题 2 行高
+    title.zh: 標題 2 行高
     type: variable-number
     default: 1.5
   -
@@ -1489,10 +1489,10 @@ settings:
         label: Default (Left/Start)
         value: h2-text-align-start
       -
-        label: Center
+        label: 置中
         value: h2-text-align-center
       -
-        label: Right/End
+        label: 靠右／結尾
         value: h2-text-align-end
   -
     id: h3-settings
@@ -1503,7 +1503,7 @@ settings:
   -
     id: print-h3-color
     title: Header 3 color
-    title.zh: 标题 3 颜色
+    title.zh: 標題 3 顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1512,38 +1512,38 @@ settings:
   -
     id: h3-size
     title: Header 3 size
-    title.zh: 标题 3 字体大小
+    title.zh: 標題 3 字型大小
     type: variable-text
     default: 1.3125em
   -
     id: h3-font
     title: Header 3 font family
-    title.zh: 标题 3 字体
+    title.zh: 標題 3 字型
     type: variable-text
     default: ""
   -
     id: h3-toggle-underline
     title: toggle h3 underline
-    title.zh: 开启h3下划线
+    title.zh: 啟用h3下划線
     type: class-toggle
     default: false
   -
     id: h3-underline-width
     title: Header 6 underline width
-    title.zh: 下划线宽度
+    title.zh: 下划線寬度
     type: variable-text
     default: 1px
   -
     id: h3-underline-style
     title: Header 3 underline style
-    title.zh: 标题 3 下划线样式
+    title.zh: 標題 3 下划線样式
     description: solid, double, dotted, dashed, groove, ridge
     type: variable-text
     default: solid
   -
     id: h3-underline-color
     title: Header 3 underline color
-    title.zh: 标题 3 下划线颜色
+    title.zh: 標題 3 下划線顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1552,19 +1552,19 @@ settings:
   -
     id: h3-toggle-short-underline
     title: Toggle h3 underline (Shorter)
-    title.zh: 开启h3下划线 （短线）
+    title.zh: 啟用h3下划線 （短線）
     type: class-toggle
     default: false
   -
     id: header-3-background
     title: Toggle h3 Background
-    title.zh: 开启h3背景颜色
+    title.zh: 啟用h3背景顏色
     type: class-toggle
     default: false
   -
     id: h3-bg-color
     title: h3 background color
-    title.zh: 标题 3 背景颜色
+    title.zh: 標題 3 背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1573,13 +1573,13 @@ settings:
   -
     id: h3-weight
     title: h3 font weight
-    title.zh: 标题 3 字重
+    title.zh: 標題 3 字重
     type: variable-text
     default: bold
   -
     id: h3-line-height
     title: Header 3 line height
-    title.zh: 标题 3 行高
+    title.zh: 標題 3 行高
     type: variable-number
     default: 1.5
   -
@@ -1594,10 +1594,10 @@ settings:
         label: Default (Left/Start)
         value: h3-text-align-start
       -
-        label: Center
+        label: 置中
         value: h3-text-align-center
       -
-        label: Right/End
+        label: 靠右／結尾
         value: h3-text-align-end
   -
     id: h4-settings
@@ -1608,7 +1608,7 @@ settings:
   -
     id: print-h4-color
     title: Header 4 color
-    title.zh: 标题 4 颜色
+    title.zh: 標題 4 顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1617,38 +1617,38 @@ settings:
   -
     id: h4-size
     title: Header 4 size
-    title.zh: 标题 4 字体大小
+    title.zh: 標題 4 字型大小
     type: variable-text
     default: 1.1875em
   -
     id: h4-font
     title: Header 4 font family
-    title.zh: 标题 4 字体
+    title.zh: 標題 4 字型
     type: variable-text
     default: ""
   -
     id: h4-toggle-underline
     title: toggle h4 underline
-    title.zh: 开启H4下划线
+    title.zh: 啟用H4下划線
     type: class-toggle
     default: false
   -
     id: h4-underline-width
     title: Header 4 underline width
-    title.zh: 下划线宽度
+    title.zh: 下划線寬度
     type: variable-text
     default: 1px
   -
     id: h4-underline-style
     title: Header 4 underline style
-    title.zh: 标题 4 下划线样式
+    title.zh: 標題 4 下划線样式
     description: solid, double, dotted, dashed, groove, ridge
     type: variable-text
     default: solid
   -
     id: h4-underline-color
     title: Header 4 underline color
-    title.zh: 标题 4 下划线颜色
+    title.zh: 標題 4 下划線顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1657,19 +1657,19 @@ settings:
   -
     id: h4-toggle-short-underline
     title: Toggle h4 underline (Shorter)
-    title.zh: 开启h4下划线 （短线）
+    title.zh: 啟用h4下划線 （短線）
     type: class-toggle
     default: false
   -
     id: header-4-background
     title: Toggle h4 Background
-    title.zh: 开启h4背景颜色
+    title.zh: 啟用h4背景顏色
     type: class-toggle
     default: false
   -
     id: h4-bg-color
     title: h4 background color
-    title.zh: 标题 4 背景颜色
+    title.zh: 標題 4 背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1678,13 +1678,13 @@ settings:
   -
     id: h4-weight
     title: h4 font weight
-    title.zh: 标题 4 字重
+    title.zh: 標題 4 字重
     type: variable-text
     default: bold
   -
     id: h4-line-height
     title: Header 4 line height
-    title.zh: 标题 4 行高
+    title.zh: 標題 4 行高
     type: variable-number
     default: 1.5
   -
@@ -1699,10 +1699,10 @@ settings:
         label: Default (Left/Start)
         value: h4-text-align-start
       -
-        label: Center
+        label: 置中
         value: h4-text-align-center
       -
-        label: Right/End
+        label: 靠右／結尾
         value: h4-text-align-end
   -
     id: h5-settings
@@ -1721,38 +1721,38 @@ settings:
   -
     id: h5-size
     title: Header 5 size
-    title.zh: 标题 5 字体大小
+    title.zh: 標題 5 字型大小
     type: variable-text
     default: 1.0625em
   -
     id: h5-font
     title: Header 5 font family
-    title.zh: 标题 5 字体
+    title.zh: 標題 5 字型
     type: variable-text
     default: ""
   -
     id: h5-toggle-underline
     title: toggle h5 underline
-    title.zh: 开启H5下划线
+    title.zh: 啟用H5下划線
     type: class-toggle
     default: false
   -
     id: h5-underline-width
     title: Header 5 underline width
-    title.zh: 下划线宽度
+    title.zh: 下划線寬度
     type: variable-text
     default: 1px
   -
     id: h5-underline-style
     title: Header 5 underline style
-    title.zh: 标题 5 下划线样式
+    title.zh: 標題 5 下划線样式
     description: solid, double, dotted, dashed, groove, ridge
     type: variable-text
     default: solid
   -
     id: h5-underline-color
     title: Header 5 underline color
-    title.zh: 标题 5 下划线颜色
+    title.zh: 標題 5 下划線顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1761,19 +1761,19 @@ settings:
   -
     id: h5-toggle-short-underline
     title: Toggle h5 underline (Shorter)
-    title.zh: 开启H5下划线 （短线）
+    title.zh: 啟用H5下划線 （短線）
     type: class-toggle
     default: false
   -
     id: header-5-background
     title: Toggle h5 Background
-    title.zh: 开启h5背景颜色
+    title.zh: 啟用h5背景顏色
     type: class-toggle
     default: false
   -
     id: h5-bg-color
     title: h5 background color
-    title.zh: 标题 5 背景颜色
+    title.zh: 標題 5 背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1782,7 +1782,7 @@ settings:
   -
     id: h5-weight
     title: h5 font weight
-    title.zh: 标题 5 字重
+    title.zh: 標題 5 字重
     type: variable-text
     default: bold
   -
@@ -1797,10 +1797,10 @@ settings:
         label: Default (Left/Start)
         value: h5-text-align-start
       -
-        label: Center
+        label: 置中
         value: h5-text-align-center
       -
-        label: Right/End
+        label: 靠右／結尾
         value: h5-text-align-end
   -
     id: h6-settings
@@ -1811,7 +1811,7 @@ settings:
   -
     id: print-h6-color
     title: Header 6 color
-    title.zh: 标题 6 颜色
+    title.zh: 標題 6 顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1820,38 +1820,38 @@ settings:
   -
     id: h6-size
     title: Header 6 size
-    title.zh: 标题 6 字体大小
+    title.zh: 標題 6 字型大小
     type: variable-text
     default: 1em
   -
     id: h6-font
     title: Header 6 font family
-    title.zh: 标题 6 字体
+    title.zh: 標題 6 字型
     type: variable-text
     default: ""
   -
     id: h6-toggle-underline
     title: Toggle h6 underline
-    title.zh: 开启h6下划线
+    title.zh: 啟用h6下划線
     type: class-toggle
     default: false
   -
     id: h6-underline-width
     title: Header 6 underline width
-    title.zh: 下划线宽度
+    title.zh: 下划線寬度
     type: variable-text
     default: 1px
   -
     id: h6-underline-style
     title: Header 6 underline style
-    title.zh: 标题 6 下划线样式
+    title.zh: 標題 6 下划線样式
     description: solid, double, dotted, dashed, groove, ridge
     type: variable-text
     default: solid
   -
     id: h6-underline-color
     title: Header 6 underline color
-    title.zh: 标题 6 下划线颜色
+    title.zh: 標題 6 下划線顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1860,19 +1860,19 @@ settings:
   -
     id: h6-toggle-short-underline
     title: Toggle h6 underline (Shorter)
-    title.zh: 开启h6下划线 （短线）
+    title.zh: 啟用h6下划線 （短線）
     type: class-toggle
     default: false
   -
     id: header-6-background
     title: Toggle h6 background
-    title.zh: 开启h6背景颜色
+    title.zh: 啟用h6背景顏色
     type: class-toggle
     default: false
   -
     id: h6-bg-color
     title: h6 background color
-    title.zh: 标题 6 背景颜色
+    title.zh: 標題 6 背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -1881,7 +1881,7 @@ settings:
   -
     id: h6-weight
     title: h6 font weight
-    title.zh: 标题 6 字重
+    title.zh: 標題 6 字重
     type: variable-text
     default: bold
   -
@@ -1896,22 +1896,22 @@ settings:
         label: Default (Left/Start)
         value: h6-text-align-start
       -
-        label: Center
+        label: 置中
         value: h6-text-align-center
       -
-        label: Right/End
+        label: 靠右／結尾
         value: h6-text-align-end
   -
     id: other-typography-settings
     title: 2.2.4 Other typography settings
-    title.zh: 2.2.4 其他排版设置
+    title.zh: 2.2.4 其他排版設定
     type: heading
     level: 3
     collapsed: true
   -
     id: file-line-width
     title: Line width (in the mode of 'readable line length')
-    title.zh: 行宽（缩减栏宽模式下）
+    title.zh: 行寬（缩减欄寬模式下）
     description: The maximum line width in rem units (1rem = Body font size)
     type: variable-number
     default: 45
@@ -1919,20 +1919,20 @@ settings:
   -
     id: line-height-main
     title: Line height
-    title.zh: 行间距
+    title.zh: 行間距
     type: variable-number
     default: 1.5
   -
     id: toggle-paragraph-spacing
     title: Toggle paragraph spacing in reading mode
-    title.zh: 开启阅读模式段间距
-    description.zh: 开启后对多个<br>标记不再生效
+    title.zh: 啟用閱讀模式段間距
+    description.zh: 啟用後对多個<br>標记不再生效
     type: class-toggle
     default: false
   -
     id: paragraph-spacing
     title: Paragraph spacing
-    title.zh: 段间距
+    title.zh: 段間距
     type: variable-number-slider
     default: 1
     min: 0
@@ -1941,7 +1941,7 @@ settings:
   -
     id: letter-space-main
     title: Letter spacing
-    title.zh: 字间距
+    title.zh: 字間距
     type: variable-number-slider
     default: 0
     min: 0
@@ -1951,7 +1951,7 @@ settings:
     id: text-indentation-two-em
     title: Slight indentation of the first line
     title.zh: 段落首行缩进
-    description.zh: 开启全局生效，单独生效只需要在,笔记yaml声明cssclass：indent。阅读模式缩进效果需要安装Contextual Typography插件
+    description.zh: 啟用全局生效，單獨生效只需要在,筆記yaml声明cssclass：indent。閱讀模式缩进效果需要安装Contextual Typography插件
     description: Enable global effect, local effect only need to declare "cssclass：indent" in the YAML area. Contextual Typography plugin needs to be installed in Reading mode.
     type: class-toggle
     default: false
@@ -1960,7 +1960,7 @@ settings:
     id: justify-align
     title: Alignment of both ends
     title.zh: 段落两端对齐
-    description.zh: 开启全局生效，单独生效只需要在,笔记yaml声明cssclass：text-justify。
+    description.zh: 啟用全局生效，單獨生效只需要在,筆記yaml声明cssclass：text-justify。
     description: Enable global effect, local effect only need to declare "cssclass：text-justify" in the YAML area. 
     type: class-toggle
     default: false
@@ -1968,65 +1968,65 @@ settings:
   -
     id: reduce-bottom-padding
     title: Reduce padding bottom of pages
-    title.zh: 缩减笔记下方预留空白大小
+    title.zh: 缩减筆記下方预留空白大小
     type: class-toggle
     default: false
   -
     id: bottom-padding-value
     title: Adjust padding bottom of pages
-    title.zh: 调整笔记下方预留空白大小
+    title.zh: 調整筆記下方预留空白大小
     type: variable-text
     default: 0em
   -
     id: toggle-left-aligned-content
     title: Toggle Left-aligned note content
-    title.zh: 开启笔记内容居左
-    description.zh: 开启后内容整体居左，而不是默认居中
+    title.zh: 啟用筆記內容居左
+    description.zh: 啟用後內容整體居左，而不是預設居中
     description: Left-aligned content when turned on, instead of centered by default
     type: class-toggle
     default: false
   -
     id: split-pane-typography-settings
     title: 2.2.5 *.md file in split pane
-    title.zh: 2.2.5 侧面拆分面板中的md文件
+    title.zh: 2.2.5 側面拆分面板中的md檔案
     type: heading
     level: 3
     collapsed: true
   -
     id: font-size-split
     title: Font size
-    title.zh: 字体大小
+    title.zh: 字型大小
     type: variable-text
     default: 0.85em
   -
     id: line-height-split
     title: Line height
-    title.zh: 行间距
+    title.zh: 行間距
     type: variable-number
     default: 1.3
   -
     id: default-split-style
     title: Toggle default style
-    title.zh: 切换默认样式
+    title.zh: 切換預設样式
     type: class-toggle
     default: false
   -
     id: inline-title-settings
     title: 2.2.6 Inline title
-    title.zh: 2.2.6 页面内标题
+    title.zh: 2.2.6 頁面內標題
     type: heading
     level: 3
     collapsed: true
   -
     id: inline-title-font
     title: Inline title font
-    title.zh: 页面内文件名字体
+    title.zh: 頁面內檔案名字型
     type: variable-text
     default: ""
   -
     id: inline-title-color
     title: Inline title color
-    title.zh: 页面内标题颜色
+    title.zh: 頁面內標題顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2035,44 +2035,44 @@ settings:
   -
     id: inline-title-size
     title: Inline title size
-    title.zh: 页面内标题字体大小
+    title.zh: 頁面內標題字型大小
     type: variable-text
     default: 1.5625em
   -
     id: inline-title-line-height
     title: Inline title line height
-    title.zh: 页面内标题行间距
+    title.zh: 頁面內標題行間距
     type: variable-number
     default: 1.2
   -
     id: inline-title-weight
     title: Inline title weight
-    title.zh: 页面内标题字重
+    title.zh: 頁面內標題字重
     type: variable-text
     default: "700"
   -
     id: inline-title-toggle-underline
     title: Toggle underline
-    title.zh: 开启页面内标题下划线
+    title.zh: 啟用頁面內標題下划線
     type: class-toggle
     default: false
   -
     id: inline-title-underline-width
     title: Inline title underline width
-    title.zh: 页面内标题下划线宽度
+    title.zh: 頁面內標題下划線寬度
     type: variable-text
     default: 2px
   -
     id: inline-title-underline-style
     title: Inline title underline style
-    title.zh: 页面内标题下划线样式
+    title.zh: 頁面內標題下划線样式
     description: solid, double, dotted, dashed, groove, ridge
     type: variable-text
     default: solid
   -
     id: inline-title-underline-color
     title: Inline title underline color
-    title.zh: 页面内标题下划线颜色
+    title.zh: 頁面內標題下划線顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2081,19 +2081,19 @@ settings:
   -
     id: inline-title-toggle-short-underline
     title: Toggle underline (Shorter)
-    title.zh: 开启页面内标题下划线 （短线）
+    title.zh: 啟用頁面內標題下划線 （短線）
     type: class-toggle
     default: false
   -
     id: toggle-inline-title-background
     title: Toggle inline title background
-    title.zh: 开启页面内标题背景颜色
+    title.zh: 啟用頁面內標題背景顏色
     type: class-toggle
     default: false
   -
     id: inline-title-bg-color
     title: Inline title background color
-    title.zh: 页面内标题背景颜色
+    title.zh: 頁面內標題背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2102,13 +2102,13 @@ settings:
   -
     id: inline-title-bg-url
     title: Inline title background image (url)
-    title.zh: 页面内标题背景图片 (url)
+    title.zh: 頁面內標題背景圖片 (url)
     type: variable-text
     default: "none"
   -
     id: inline-title-text-align-settings
     title: Inline title text-align
-    title.zh: 页面内标题位置
+    title.zh: 頁面內標題位置
     type: class-select
     allowEmpty: false
     default: inline-title-text-align-start
@@ -2117,10 +2117,10 @@ settings:
         label: Default (Left/Start)
         value: inline-title-text-align-start
       -
-        label: Center
+        label: 置中
         value: inline-title-text-align-center
       -
-        label: Right/End
+        label: 靠右／結尾
         value: inline-title-text-align-end
   -
     id: style-change-options
@@ -2132,7 +2132,7 @@ settings:
   -
     id: activeline-background
     title: Active line background color
-    title.zh: 所在行高亮颜色
+    title.zh: 所在行高亮顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2147,47 +2147,47 @@ settings:
   -
     id: plain-file-title
     title: Remove colorful background of active file title
-    title.zh: 取消激活文件标题的彩色背景
+    title.zh: 取消激活檔案標題的彩色背景
     description: Make it austere
     type: class-toggle
     default: false
   -
     id: title-justify-start
     title: Toggle title navigation bar position to left
-    title.zh: 标题导航栏左对齐
+    title.zh: 標題导航欄左对齐
     type: class-toggle
     default: false
   -
     id: fancy-hr-folder
     title: 2.3.1 Dividing line (Horizontal ruler, hr, ---)
-    title.zh: 2.3.1 分割线（hr，---）
+    title.zh: 2.3.1 分割線（hr，---）
     type: heading
     level: 3
     collapsed: true
   -
     id: fancy-hr
     title: Fancy Dividing line (Horizontal ruler, hr, ---)
-    title.zh: 装饰性分割线（hr，---）
+    title.zh: 装饰性分割線（hr，---）
     type: class-select
     allowEmpty: false
     default: default-hr
     options:
       -
-        label: Default
+        label: 預設
         value: default-hr
       -
-        label: with icons
+        label: 含圖示
         value: fancy-hr-icon
       -
-        label: without icons
+        label: 不含圖示
         value: fancy-hr-no-icon
       -
-        label: with Numbers
+        label: 含編號
         value: fancy-hr-number
   -
     id: fancy-hr-folder-icon
     title: 2.3.1.1 w/ icons
-    title.zh: 2.3.1.1 有图标的hr
+    title.zh: 2.3.1.1 有圖標的hr
     type: heading
     level: 4
     collapsed: true
@@ -2226,22 +2226,22 @@ settings:
   -
     id: fancy-hr-icon
     title: Centre icon
-    title.zh: 分割线中间图标
+    title.zh: 分割線中間圖標
     description: Do not remove the quotes
-    description.zh: 保留引号
+    description.zh: 保留引號
     type: variable-text
     default: "'😀'"
   -
     id: fancy-hr-rotate
     title: Degree of icon rotation
-    title.zh: 图标旋转角度
+    title.zh: 圖標旋转角度
     type: variable-number
     default: 0
     format: deg
   -
     id: fancy-hr-folder-no-icon
     title: 2.3.1.2 w/o icons
-    title.zh: 2.3.1.2 没有图标的hr
+    title.zh: 2.3.1.2 没有圖標的hr
     type: heading
     level: 4
     collapsed: true
@@ -2280,7 +2280,7 @@ settings:
   -
     id: fancy-hr-folder-with-number
     title: 2.3.1.3 w/ numbers
-    title.zh: 2.3.1.3 带数字的hr
+    title.zh: 2.3.1.3 带數字的hr
     type: heading
     level: 4
     collapsed: true
@@ -2335,13 +2335,13 @@ settings:
   -
     id: hollow-number
     title: Toggle hollow numbers
-    title.zh: 切换空心数字
+    title.zh: 切換空心數字
     type: class-toggle
     default: false
   -
     id: hr-numbers-text-fill
     title: Fill color
-    title.zh: 数字颜色
+    title.zh: 數字顏色
     description: Color inside the numbers
     type: variable-themed-color
     opacity: true
@@ -2351,7 +2351,7 @@ settings:
   -
     id: hr-numbers-text-stroke
     title: Stroke color
-    title.zh: 线条颜色
+    title.zh: 線條顏色
     description: Color of lines drawn around numbers
     type: variable-themed-color
     opacity: true
@@ -2361,14 +2361,14 @@ settings:
   -
     id: list-style-change-options-folder
     title: 2.3.2 List
-    title.zh: 2.3.2 列表
+    title.zh: 2.3.2 清單
     type: heading
     level: 3
     collapsed: true
   -
     id: line-height-list
     title: Line height of list（Read mode）
-    title.zh: 列表与正文行间距（阅读模式）
+    title.zh: 清單與正文行間距（閱讀模式）
     type: variable-number-slider
     default: 2
     min: 1
@@ -2377,7 +2377,7 @@ settings:
   -
     id: list-spacing-bt
     title: List Spacing
-    title.zh: 列表项间距
+    title.zh: 清單項間距
     type: variable-number-slider
     default: 1
     min: 0
@@ -2386,7 +2386,7 @@ settings:
   -
     id: list-indent
     title: List indent
-    title.zh: 列表缩进间距
+    title.zh: 清單缩进間距
     type: variable-number-slider
     default: 2
     format: em
@@ -2396,20 +2396,20 @@ settings:
   -
     id: list-style-change-options-unordered
     title: 2.3.2.1 Unordered list
-    title.zh: 2.3.2.1 无序列表
+    title.zh: 2.3.2.1 无序清單
     type: heading
     level: 4
     collapsed: true
   -
     id: colorful-unordered-list
     title: Toggle colorful unordered list marker
-    title.zh: 启用彩色无序列表符号
+    title.zh: 啟用彩色无序清單符號
     type: class-toggle
     default: false
   -
     id: unordered-list-style-options
     title: Unordered list marker style
-    title.zh: 无序列表样式
+    title.zh: 无序清單样式
     type: class-select
     allowEmpty: false
     default: bt-default-unordered-list
@@ -2418,10 +2418,10 @@ settings:
         label: Blue Topaz Default
         value: bt-default-unordered-list
       -
-        label: Custom
+        label: 自訂
         value: custom-unordered-list
       -
-        label: Obsidian default
+        label: Obsidian 預設
         value: default-list-marker
   -
     id: options-bt-default
@@ -2432,13 +2432,13 @@ settings:
   -
     id: list-ul-marker-size
     title: Bullet size
-    title.zh: 符号大小
+    title.zh: 符號大小
     type: variable-text
     default: 1em
   -
     id: list-ul-marker-color
     title: Text color (1st level)
-    title.zh: 符号颜色（第一层）
+    title.zh: 符號顏色（第一層）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2453,19 +2453,19 @@ settings:
   -
     id: list-ul-marker-1
     title: List symbol (1st level)
-    title.zh: 符号（第一层）
+    title.zh: 符號（第一層）
     type: variable-text
     default: '"\2022"'
   -
     id: list-ul-marker-size-1
     title: Bullet size (1st level)
-    title.zh: 符号大小（第一层）
+    title.zh: 符號大小（第一層）
     type: variable-text
     default: 1em
   -
     id: list-ul-marker-color-1
     title: Bullet color (1st level)
-    title.zh: 符号颜色（第一层）
+    title.zh: 符號顏色（第一層）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2474,19 +2474,19 @@ settings:
   -
     id: list-ul-marker-2
     title: List symbol (2nd level)
-    title.zh: 符号（第二层）
+    title.zh: 符號（第二層）
     type: variable-text
     default: '"\25E6"'
   -
     id: list-ul-marker-size-2
     title: Bullet size (2nd level)
-    title.zh: 符号大小（第二层）
+    title.zh: 符號大小（第二層）
     type: variable-text
     default: 1em
   -
     id: list-ul-marker-color-2
     title: Bullet color (2nd level)
-    title.zh: 符号颜色（第二层）
+    title.zh: 符號顏色（第二層）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2495,19 +2495,19 @@ settings:
   -
     id: list-ul-marker-3
     title: List symbol (3rd level)
-    title.zh: 符号（第三层）
+    title.zh: 符號（第三層）
     type: variable-text
     default: '"\25AA"'
   -
     id: list-ul-marker-size-3
     title: Bullet size (3rd level)
-    title.zh: 符号大小（第三层）
+    title.zh: 符號大小（第三層）
     type: variable-text
     default: 1em
   -
     id: list-ul-marker-color-3
     title: Bullet color (3rd level)
-    title.zh: 符号颜色（第三层）
+    title.zh: 符號顏色（第三層）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2516,19 +2516,19 @@ settings:
   -
     id: list-ul-marker-4
     title: List symbol (4th level)
-    title.zh: 符号（第四层）
+    title.zh: 符號（第四層）
     type: variable-text
     default: '"\25E6"'
   -
     id: list-ul-marker-size-4
     title: Bullet size (4th level)
-    title.zh: 符号大小（第四层）
+    title.zh: 符號大小（第四層）
     type: variable-text
     default: 1em
   -
     id: list-ul-marker-color-4
     title: Bullet color (4th level)
-    title.zh: 符号颜色（第四层）
+    title.zh: 符號顏色（第四層）
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2537,37 +2537,37 @@ settings:
   -
     id: list-style-change-options-ordered
     title: 2.3.2.2 Ordered list
-    title.zh: 2.3.2.2 有序列表
+    title.zh: 2.3.2.2 有序清單
     type: heading
     level: 4
     collapsed: false
   -
     id: colorful-ordered-list
     title: Toggle colorful ordered list marker
-    title.zh: 启用彩色有序列表符号
+    title.zh: 啟用彩色有序清單符號
     type: class-toggle
     default: false
   -
     id: ordered-list-style-options
     title: Ordered List marker style
-    title.zh: 有序列表样式
+    title.zh: 有序清單样式
     type: class-select
     allowEmpty: false
     default: default-ol-list-marker
     options:
       -
-        label: Custom
+        label: 自訂
         value: custom-ordered-list
       -
         label: 1.1.1
         value: ordered-list-style-1
       -
-        label: Obsidian default
+        label: Obsidian 預設
         value: default-ol-list-marker
   -
     id: list-ol-number-color
     title: Number color of ordered list
-    title.zh: 有序列表数字颜色
+    title.zh: 有序清單數字顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2576,35 +2576,35 @@ settings:
   -
     id: list-ol-marker-1
     title: List symbol (1st level)
-    title.zh: 有序列表第一层符号
+    title.zh: 有序清單第一層符號
     description: 数字：decimal，小写字母：lower-latin，小写罗马数字：lower-roman
     type: variable-text
     default: decimal
   -
     id: list-ol-marker-2
     title: List symbol (2nd level)
-    title.zh: 有序列表第二层符号
+    title.zh: 有序清單第二層符號
     description: 数字：decimal，小写字母：lower-latin，小写罗马数字：lower-roman
     type: variable-text
     default: lower-latin
   -
     id: list-ol-marker-3
     title: List symbol (3rd level)
-    title.zh: 有序列表第三层符号
+    title.zh: 有序清單第三層符號
     description: 数字：decimal，小写字母：lower-latin，小写罗马数字：lower-roman
     type: variable-text
     default: lower-roman
   -
     id: list-ol-marker-4
     title: List symbol (4th level)
-    title.zh: 有序列表第四层符号
+    title.zh: 有序清單第四層符號
     description: 数字：decimal，小写字母：lower-latin，小写罗马数字：lower-roman
     type: variable-text
     default: decimal
   -
     id: list-style-change-options
     title: List style in reading view
-    title.zh: 阅读视图列表样式
+    title.zh: 閱讀视圖清單样式
     type: class-select
     allowEmpty: false
     default: list-no-border
@@ -2627,14 +2627,14 @@ settings:
   -
     id: indentation-line-styles
     title: 2.3.2.3 Indentation lines
-    title.zh: 2.3.2.3 层级线设置
+    title.zh: 2.3.2.3 層級線設定
     type: heading
     level: 4
     collapsed: false
   -
     id: bt-connected-indent-hover
     title: Toggle connected indent (Hovering)
-    title.zh: 启用Connected indent lines（鼠标悬浮）
+    title.zh: 啟用Connected indent lines（鼠標悬浮）
     description: Inspired from the CSS snippet by KillyMXI (https://gist.github.com/KillyMXI/cbef8edff6dd55d9e6ea4df66567e9b1)
     type: class-toggle
     default: true
@@ -2649,19 +2649,19 @@ settings:
   -
     id: bt-colorful-connected-indent-hover
     title: Toggle colorful indentation lines (Hovering)
-    title.zh: 启用彩色Connected indent lines（鼠标悬浮）
+    title.zh: 啟用彩色Connected indent lines（鼠標悬浮）
     type: class-toggle
     default: true
   -
     id: bt-indentation-width-hover
     title: Width of indentation lines (Hovering)
-    title.zh: 层级线宽度 （Hovering）
+    title.zh: 層級線寬度 （Hovering）
     type: variable-text
     default: 3px
   -
     id: bt-list-indentation-margin-left-editing
     title: Move to right by ?px (Editing)
-    title.zh: 向右移动 ?px (Editing)
+    title.zh: 向右移動 ?px (Editing)
     type: variable-text
     default: 1px
   -
@@ -2683,7 +2683,7 @@ settings:
   -
     id: bt-colorful-indentation-lines-editing
     title: Toggle colorful indentation lines (Editing)
-    title.zh: 启用彩色层级线 （编辑）
+    title.zh: 啟用彩色層級線 （编辑）
     type: class-toggle
     default: false
   -
@@ -2695,31 +2695,31 @@ settings:
   -
     id: bt-list-indentation-margin-left-reading
     title: Move to right by ?px (Reading)
-    title.zh: 向右移动 ?px (Reading)
+    title.zh: 向右移動 ?px (Reading)
     type: variable-text
     default: 1px
   -
     id: bt-colorful-indentation-lines
     title: Toggle colorful indentation lines (Reading)
-    title.zh: 启用彩色层级线 （阅读）
+    title.zh: 啟用彩色層級線 （閱讀）
     type: class-toggle
     default: false
   -
     id: bt-colorful-indentation-line-options
     title: Line styles (Reading)
-    title.zh: 层级线样式 （阅读）
+    title.zh: 層級線样式 （閱讀）
     type: class-select
     allowEmpty: false
     default: default-indentation-line
     options:
       -
-        label: Default
+        label: 預設
         value: default-indentation-line
       -
-        label: Gradient
+        label: 漸層
         value: bt-indentation-line-gradient
       -
-        label: Image
+        label: 圖片
         value: bt-indentation-line-image
   -
     id: bt-indentation-gradient-color-1
@@ -2740,52 +2740,52 @@ settings:
   -
     id: bt-colorful-indentation-width
     title: Width of colorful indentation lines (Reading)
-    title.zh: 彩色层级线宽度 （阅读）
+    title.zh: 彩色層級線寬度 （閱讀）
     type: variable-text
     default: 1px
   -
     id: bt-indentation-line-image
     title: Add an image as indentation lines (Reading)
-    title.zh: 层级线背景图片 （阅读）
+    title.zh: 層級線背景圖片 （閱讀）
     type: variable-text
     default: none
   -
     id: folder-style-change-options-folder
     title: 2.3.3 Folder
-    title.zh: 2.3.3 文件夹
+    title.zh: 2.3.3 檔案夹
     type: heading
     level: 3
     collapsed: true
   -
     id: file-bg-shape-option
     title: File background shape
-    title.zh: 文件背景形状
+    title.zh: 檔案背景形状
     type: class-select
     allowEmpty: false
     default: file-shape-default
     options:
       -
-        label: Rectangle
+        label: 矩形
         value: file-shape-default
       -
-        label: Rounded Rectangle
+        label: 圓角矩形
         value: file-bg-rounded-rectangle
       -
-        label: Pill
+        label: 膠囊
         value: file-bg-pill
   -
     id: file-name-style-option
     title: File name style
-    title.zh: 文件名样式
+    title.zh: 檔案名样式
     type: class-select
     allowEmpty: false
     default: file-name-non-wrapped
     options:
       -
-        label: Wrapped
+        label: 換行
         value: file-name-wrapped
       -
-        label: Non-wrapped
+        label: 不換行
         value: file-name-non-wrapped
       -
         label: File Name Scrolling When Hovering
@@ -2793,21 +2793,21 @@ settings:
   -
     id: dark-background-file
     title: Dark file background
-    title.zh: 当前文件背景变深
+    title.zh: 目前檔案背景變深
     type: class-toggle
     default: false
   -
     id: remove-file-icons
     title: Remove file icons
-    title.zh: 移除文件前图标
+    title.zh: 移除檔案前圖標
     description: To remove the icons before .md files
-    description.zh: 移除md文件前图标
+    description.zh: 移除md檔案前圖標
     type: class-toggle
     default: false
   -
     id: text-folder-file-icon
     title: Color of file icons
-    title.zh: 文件前图标颜色
+    title.zh: 檔案前圖標顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2816,50 +2816,50 @@ settings:
   -
     id: folder-icons
     title: Activate Folder Icons
-    title.zh: 激活文件夹图标
+    title.zh: 激活檔案夹圖標
     type: class-toggle
     default: true
   -
     id: remove-first-folder-icon
     title: Remove the first-layer folder icons
-    title.zh: 去除第一层文件夹前图标
+    title.zh: 去除第一層檔案夹前圖標
     type: class-toggle
     default: true
   -
     id: remove-arrow
     title: Folder Icons w/o arrows (Collapse Indicator)
-    title.zh: 移除文件夹箭头图标（折叠图标）
+    title.zh: 移除檔案夹箭头圖標（折叠圖標）
     type: class-toggle
     default: true
   -
     id: folder-note-underline
     title: Toggle Folder note underline
-    title.zh: 开启文件夹下划线
+    title.zh: 啟用檔案夹下划線
     type: class-toggle
     default: false
   -
     id: folder-note-dot
     title: Toggle Folder note dot
-    title.zh: 文件夹后添加一个圆点
+    title.zh: 檔案夹後添加一個圆点
     type: class-toggle
     default: false
   -
     id: folder-style-change-options-colorful-folder
     title: 2.3.3.1 Colorful folder
-    title.zh: 2.3.3.1 彩色文件夹
+    title.zh: 2.3.3.1 彩色檔案夹
     type: heading
     level: 4
     collapsed: false
   -
     id: bt-toggle-colorful-folder
     title: Toggle colorful folders
-    title.zh: 启用彩色文件夹
+    title.zh: 啟用彩色檔案夹
     type: class-toggle
     default: true
   -
     id: folder-style-change-options-colorful
     title: Select folder colorful mode
-    title.zh: 彩色化类型
+    title.zh: 彩色化類型
     type: class-select
     allowEmpty: false
     default: folder-style-change-options-colorful-border
@@ -2880,12 +2880,12 @@ settings:
         label: Tab-liked
         value: folder-style-change-options-colorful-tab-liked
       -
-        label: Border
+        label: 邊框
         value: folder-style-change-options-colorful-border
   -
     id: folder-style-change-options-colorful-subfolder
     title: Folder color palette
-    title.zh: 文件夹配色
+    title.zh: 檔案夹配色
     type: class-select
     allowEmpty: false
     default: folder-colorful-six
@@ -2909,12 +2909,12 @@ settings:
         label: Style 6
         value: folder-colorful-six
       -
-        label: Custom
+        label: 自訂
         value: folder-colorful-custom
   -
     id: folder-colorful-custom-color
     title: Custom color of folder
-    title.zh: 自定义文件夹配色
+    title.zh: 自訂檔案夹配色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -2936,7 +2936,7 @@ settings:
     default: blockquote-style-default
     options:
       -
-        label: Default
+        label: 預設
         value: blockquote-style-default
       -
         label: With quotation mark
@@ -2948,10 +2948,10 @@ settings:
         label: Speech Bubble 2
         value: blockquote-style-speech-bubble-two
       -
-        label: Outline
+        label: 外框
         value: blockquote-style-outline
       -
-        label: Border left
+        label: 左側邊框
         value: blockquote-style-border-left
   -
     id: pdf-style
@@ -2970,7 +2970,7 @@ settings:
   -
     id: hr-for-pagination
     title: Use hr (---) for paging
-    title.zh: 使用分隔符（---）分页
+    title.zh: 使用分隔符（---）分頁
     type: class-toggle
     default: false
   -
@@ -2983,13 +2983,13 @@ settings:
   -
     id: show-url-after-link
     title: Print URL after links
-    title.zh: 显示地址超链接
+    title.zh: 顯示地址超連結
     type: class-toggle
     default: false
   -
     id: print-strong-color
     title: Strong color
-    title.zh: 粗体颜色
+    title.zh: 粗体顏色
     type: variable-themed-color
     opacity: false
     format: hex
@@ -2998,7 +2998,7 @@ settings:
   -
     id: print-em-color
     title: Italic type color
-    title.zh: 斜体颜色
+    title.zh: 斜体顏色
     type: variable-themed-color
     opacity: false
     format: hex
@@ -3007,7 +3007,7 @@ settings:
   -
     id: pdf-view-style
     title: PDF View
-    title.zh:  PDF 文件浏览样式
+    title.zh:  PDF 檔案浏览样式
     type: heading
     level: 4
     collapsed: true
@@ -3020,19 +3020,19 @@ settings:
     default: pdf-style-default-light
     options:
       -
-        label: Default
+        label: 預設
         value: pdf-style-default-light
       -
-        label: Invert colors
+        label: 反轉顏色
         value: pdf-style-invert-color-light
       -
-        label: Green
+        label: 綠色
         value: pdf-style-green-bg-light
       -
-        label: Warm
+        label: 暖色
         value: pdf-style-warm-bg-light
       -
-        label: Custom
+        label: 自訂
         value: pdf-style-custom-bg
   -
     id: ob-pdf-style-selection-dark
@@ -3043,24 +3043,24 @@ settings:
     default: pdf-style-default-dark
     options:
       -
-        label: Default
+        label: 預設
         value: pdf-style-default-dark
       -
-        label: Invert colors
+        label: 反轉顏色
         value: pdf-style-invert-color-dark
       -
-        label: Green
+        label: 綠色
         value: pdf-style-green-bg-dark
       -
-        label: Warm
+        label: 暖色
         value: pdf-style-warm-bg-dark
       -
-        label: Custom
+        label: 自訂
         value: pdf-style-custom-bg
   -
     id: custom-bg-pdf-style
     title: Custom PDF background
-    title.zh: 自定义PDF背景颜色
+    title.zh: 自訂PDF背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -3076,13 +3076,13 @@ settings:
   -
     id: adjustable-embed-content-height
     title: Fixed embedded content height
-    title.zh: 固定嵌入页面高度
+    title.zh: 固定嵌入頁面高度
     type: class-toggle
     default: false
   -
     id: embed-content-height
     title: Height of embedded content
-    title.zh: 嵌入页面高度
+    title.zh: 嵌入頁面高度
     description: Switch on the above button to activate
     type: variable-number
     default: 600
@@ -3096,25 +3096,25 @@ settings:
   -
     id: hide-embed-title
     title: Hide embedded title
-    title.zh: 隐藏嵌入文档标题
+    title.zh: 隱藏嵌入文档標題
     type: class-toggle
     default: false
   -
     id: hide-embed-banner
     title: Hide embedded banner
-    title.zh: 隐藏嵌入文档banner
+    title.zh: 隱藏嵌入文档banner
     type: class-toggle
     default: false
   -
     id: embed-hd
     title: Hide embedded headers
-    title.zh: 隐藏嵌入文档中的H1 H2 H3标题
+    title.zh: 隱藏嵌入文档中的H1 H2 H3標題
     type: class-toggle
     default: false
   -
     id: embed-hover
     title: Floating effect of embedded note when hovering
-    title.zh: 嵌入笔记浮动效果
+    title.zh: 嵌入筆記浮動效果
     type: class-toggle
     default: false
   -
@@ -3139,27 +3139,27 @@ settings:
     default: default-table
     options:
       -
-        label: Defaut table
+        label: 預設表格
         value: default-table
       -
-        label: Wrapped table (break all)
+        label: 自動換行表格（所有內容皆可斷行）
         value: wrapped-table
       -
-        label: Non-wrapped table (limited cell width)
+        label: 不換行表格（限制儲存格寬度）
         value: no-wrapped-table-cell
       -
-        label: Non-wrapped table
+        label: 不換行表格
         value: no-wrapped-table
   -
     id: show-border-table
     title: Show borders
-    title.zh: 显示表格框线
+    title.zh: 顯示表格框線
     type: class-toggle
     default: false
   -
     id: table-width
     title: Table width 
-    title.zh: md表格默认宽度
+    title.zh: md表格預設寬度
     type: class-select
     default: table-width-100
     options:
@@ -3167,14 +3167,14 @@ settings:
         label: 100%
         value: table-width-100
       -
-        label: auto
+        label: 自動
         value: table-width-auto
   -
     id: full-width-table
     title: Full-width table display
-    title.zh: md表格全宽显示
+    title.zh: md表格全寬顯示
     description: for Reading View, require Contextual Typography plugin
-    description.zh: 阅读模式下，实现效果需要安装Contextual Typography插件
+    description.zh: 閱讀模式下，实現效果需要安装Contextual Typography插件
     type: class-toggle
     default: false
   -
@@ -3186,7 +3186,7 @@ settings:
     default: table-style-default
     options:
       -
-        label: Default
+        label: 預設
         value: table-style-default
       -
         label: Style I
@@ -3209,13 +3209,13 @@ settings:
     title: Cancel cloze Style
     title.zh: 取消挖空涂黑功能
     description: In this theme, you can use ==~~your words~~==, *==~~your words~~==* and *~~your words~~* to obtain a cloze-style, active this option to cancel it
-    description.zh: 当前主题下，使用以下格式可以对文本进行涂黑或挖空 ==~~your words~~==, *==~~your words~~==* 或 *~~your words~~*，激活该选项以取消
+    description.zh: 目前主题下，使用以下格式可以对文本进行涂黑或挖空 ==~~your words~~==, *==~~your words~~==* 或 *~~your words~~*，激活该選項以取消
     type: class-toggle
     default: false
   -
     id: cloze-bg-color
     title: Cloze background color
-    title.zh: 涂黑背景颜色
+    title.zh: 涂黑背景顏色
     description: Cloze Style One, i.e. ==~~your words~~==, hovering to find "your words", should declare "cssclass：cloze" in the YAML area if you want to use them in the Live Preview mode
     type: variable-themed-color
     opacity: true
@@ -3270,38 +3270,38 @@ settings:
   -
     id: link-style
     title: 2.3.9 Links
-    title.zh: 2.3.9 链接
+    title.zh: 2.3.9 連結
     type: heading
     level: 3
     collapsed: true
   -
     id: link-underline-internal
     title: Toggle internal link underline
-    title.zh: 开启内部链接下划线（默认：无）
+    title.zh: 啟用內部連結下划線（預設：无）
     type: class-toggle
     default: false
   -
     id: link-underline-external
     title: Disable external link underline
-    title.zh: 关闭外部链接下划线（默认：有）
+    title.zh: 關閉外部連結下划線（預設：有）
     type: class-toggle
     default: false
   -
     id: link-underline-unresolved
     title: Disable unresolved link underline
-    title.zh: 关闭未创建链接下划线（默认：有）
+    title.zh: 關閉未创建連結下划線（預設：有）
     type: class-toggle
     default: false
   -
     id: colorful-link-animation
     title: Toggle colorful link background (hovering)
-    title.zh: 开启彩色链接背景颜色 （鼠标悬浮时）
+    title.zh: 啟用彩色連結背景顏色 （鼠標悬浮時）
     type: class-toggle
     default: false
   -
     id: internal-link-color
     title: Internal link color
-    title.zh: 内链颜色
+    title.zh: 內链顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -3310,13 +3310,13 @@ settings:
   -
     id: remove-external-link-icon
     title: Toggle icon after external link
-    title.zh: 去除外部链接后面的图标
+    title.zh: 去除外部連結後面的圖標
     type: class-toggle
     default: false
   -
     id: external-link-color
     title: External link color
-    title.zh: 外链颜色
+    title.zh: 外链顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -3325,13 +3325,13 @@ settings:
   -
     id: default-unresolved-link
     title: Toggle default unresolved link color
-    title.zh: 使用默认的未创建链接颜色
+    title.zh: 使用預設的未创建連結顏色
     type: class-toggle
     default: false
   -
     id: unresolved-link
     title: Unresolved Link Color
-    title.zh: 未创建链接颜色
+    title.zh: 未创建連結顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -3340,22 +3340,22 @@ settings:
   -
     id: link-click
     title: Cancel click the link to trigger auto-jump
-    title.zh: 取消编辑模式下点击链接自动跳转
+    title.zh: 取消编辑模式下点击連結自動跳转
     type: class-toggle
     default: false
     description: You can click on the link by holding down the ctrl key to jump
-    description.zh: 可以通过按住ctrl键点击链接跳转
+    description.zh: 可以通过按住ctrl键点击連結跳转
   -
     id: cursor-style-folder
     title: 2.3.10 Cursor
-    title.zh: 2.3.10 输入光标
+    title.zh: 2.3.10 輸入光標
     type: heading
     level: 3
     collapsed: true
   -
     id: cursor-color
     title: Cursor color
-    title.zh: 光标颜色
+    title.zh: 光標顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -3364,34 +3364,34 @@ settings:
   -
     id: checkbox-style-folder
     title: 2.3.11 Checkbox
-    title.zh: 2.3.11 勾选框
+    title.zh: 2.3.11 勾選框
     type: heading
     level: 3
     collapsed: true
   -
     id: enable-alternative-checkboxes
     title: Enable Alternative Checkboxes
-    title.zh: 启用扩展勾选框样式
+    title.zh: 啟用扩展勾選框样式
     description: Disable this if you are using your own implementation via a CSS Snippet.
-    description.zh: 如果启用第三方勾选框样式片段请禁用此选项
+    description.zh: 如果啟用第三方勾選框样式片段請停用此選項
     default: true
     type: class-toggle
   -
     id: circular-checkbox
     title: Circular checkbox
-    title.zh: 圆形勾选框
+    title.zh: 圆形勾選框
     type: class-toggle
     default: false
   -
     id: toggle-checked-decoration
     title: Add strikethrough for checked items
-    title.zh: 添加完成任务时的删除线
+    title.zh: 添加完成任务時的刪除線
     type: class-toggle
     default: false
   -
     id: checklist-done-color
     title: Checked text color
-    title.zh: 完成任务的文字颜色
+    title.zh: 完成任务的文字顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -3400,119 +3400,119 @@ settings:
   -
     id: checkbox-size
     title: Checkbox Size
-    title.zh: 勾选框大小
+    title.zh: 勾選框大小
     type: variable-text
     default: 1rem
   -
     id: unmute-checkbox-animation
     title: Deactivate checkbox animation
-    title.zh: 取消勾选框摇摆动画
+    title.zh: 取消勾選框摇摆動畫
     type: class-toggle
     default: false
   -
     id: bt-speech-bubble
     title: Enable speech bubble style
-    title.zh: 启用聊天气泡样式
+    title.zh: 啟用聊天气泡样式
     description: Turn on to render `- [0]` through `- [9]` as speech bubbles
-    description.zh: 开启后，将 `- [0]` 至 `- [9]` 渲染为聊天气泡
+    description.zh: 啟用後，將 `- [0]` 至 `- [9]` 渲染為聊天气泡
     type: class-toggle
     default: false
   -
     id: icons-style-folder
     title: 2.3.12 Icons
-    title.zh: 2.3.12 图标
+    title.zh: 2.3.12 圖標
     type: heading
     level: 3
     collapsed: true
   -
     id: remove-custom-svg-icons
     title: Toggle default icons
-    title.zh: 还原默认图标
+    title.zh: 还原預設圖標
     type: class-toggle
     default: false
   -
     id: default-icons
     title: Toggle default collapse icons
-    title.zh: 还原折叠图标
+    title.zh: 还原折叠圖標
     type: class-toggle
     default: false
   -
     id: enable-icon-anima
     title: Enable clickable-icons' hovering animation
-    title.zh: 开启按钮图标的鼠标悬浮动画效果
-    description.zh: 是否开启图标背景动画以及图标悬浮动画效果
+    title.zh: 啟用按钮圖標的鼠標悬浮動畫效果
+    description.zh: 是否啟用圖標背景動畫以及圖標悬浮動畫效果
     type: class-toggle
     default: false
   -
     id: images-style-folder
     title: 2.3.13 Images
-    title.zh: 2.3.13 图片
+    title.zh: 2.3.13 圖片
     type: heading
     level: 3
     collapsed: true
   -
     id: image-zoom
     title: Deactivate image zooming
-    title.zh: 取消点击图片放大效果
+    title.zh: 取消点击圖片放大效果
     type: class-toggle
     default: false
   -
     id: obsidian-default-image
     title: Obsidian default image position
-    title.zh: Obsidian默认图片位置
+    title.zh: Obsidian預設圖片位置
     type: class-toggle
     default: false
   -
     id: image-max-width
     title: Image max-width
-    title.zh: 图片最大宽度
+    title.zh: 圖片最大寬度
     type: variable-text
     default: 100%
   -
     id: image-border
     title: Image borders
-    title.zh: 图片添加边框
+    title.zh: 圖片添加邊框
     type: class-toggle
     default: false
   -
     id: icons-style-folder-1
     title: Intro to basic image position
-    title.zh: 基本图片位置简介
+    title.zh: 基本圖片位置简介
     description: You can add 🔸|Left (can also use `left`, `LEFT` or `L` to replace the `Left` before), 🔸|Right (right/RIGHT/R) and 🔸|Inline (inline/INLINE/inl/INL/Inl) 🔸|Centre/Center (CENTRE/CENTER/centre/center/C) (the “centre” one is for the “Obsidian Default Image Position above only, because Topaz's default image position is in the centre) into a image format to adjust the image position, e.g. ![[*.jpg|L]], ![[*.png|Right|200]] and ![|inl](...*.jpg)
-    description.zh: 在图片格式里添加 🔸|Left (can also use `left`, `LEFT` or `L` to replace the `Left` before), 🔸|Right (right/RIGHT/R) and 🔸|Inline (inline/INLINE/inl/INL/Inl) 🔸|Centre/Center (CENTRE/CENTER/centre/center/C) (这个选项只在开启 “Obsidian默认图片位置” 后生效，因为Topaz默认图片位置就是居中) 来改变图片位置, e.g. ![[*.jpg|L]], ![[*.png|Right|200]] and ![|inl](...*.jpg)
+    description.zh: 在圖片格式裡添加 🔸|Left (can also use `left`, `LEFT` or `L` to replace the `Left` before), 🔸|Right (right/RIGHT/R) and 🔸|Inline (inline/INLINE/inl/INL/Inl) 🔸|Centre/Center (CENTRE/CENTER/centre/center/C) (這個選項只在啟用 “Obsidian預設圖片位置” 後生效，因為Topaz預設圖片位置就是居中) 来改變圖片位置, e.g. ![[*.jpg|L]], ![[*.png|Right|200]] and ![|inl](...*.jpg)
     type: heading
     level: 4
     collapsed: true
   -
     id: icons-style-folder-2
     title: Intro to image caption
-    title.zh: 图片标题介绍
+    title.zh: 圖片標題介绍
     description: You can add 🔸#Left|your captions (can also use `left`, `LEFT` or `L` to replace the `Left`), 🔸#Right (or right/RIGHT/R)|your captions, 🔸#center/centre (CENTRE/CENTER/Center/Centre/C) |your captions and 🔸#inl (Inline/INLINE/inline/INL/Inl) |your captions into a image format to adjust the image position with a image caption, e.g. ![[*.jpg#left|Figure 1]], ![[*.png#right|Figure 2|200]], ![[*.jpg#centre|Figure 3]] and ![[*.jpg#inl|Figure 4|100]]
-    description.zh: 在图片格式里添加 🔸#left (can also use `left`, `LEFT` or `L` to replace the `Left`) |your captions, 🔸#right (or right/RIGHT/R) |your captions, 🔸#center/centre (CENTRE/CENTER/Center/Centre/C) |your captions and 🔸#inl (Inline/INLINE/inline/INL/Inl) |your captions 来改变图片位置，并添加图片标题, e.g. ![[*.jpg#left|Figure 1]], ![[*.png#right|Figure 2|200]], ![[*.jpg#C|Figure 3]] and ![[*.jpg#inl|Figure 4|100]]
+    description.zh: 在圖片格式裡添加 🔸#left (can also use `left`, `LEFT` or `L` to replace the `Left`) |your captions, 🔸#right (or right/RIGHT/R) |your captions, 🔸#center/centre (CENTRE/CENTER/Center/Centre/C) |your captions and 🔸#inl (Inline/INLINE/inline/INL/Inl) |your captions 来改變圖片位置，並添加圖片標題, e.g. ![[*.jpg#left|Figure 1]], ![[*.png#right|Figure 2|200]], ![[*.jpg#C|Figure 3]] and ![[*.jpg#inl|Figure 4|100]]
     type: heading
     level: 4
     collapsed: true
   -
     id: icons-style-folder-3
     title: Intro to image grid
-    title.zh: 图片横排介绍
+    title.zh: 圖片横排介绍
     description: You can add 🔸|+grid into some images to grid these images in a line, e.g. ![[*.jpg|+grid]] Or type ❗cssclass：img-grid❗ in YAML to make images arrange in a grid in the preview mode. require Contextual Typography plugin
-    description.zh: 在图片格式里添加 🔸|+grid 使复数的图片排成一行, e.g. ![[*.jpg|+grid]] 。或者在YAML种输入 ❗cssclass：img-grid❗最好安装 Contextual Typography 插件实现更好的并排效果
+    description.zh: 在圖片格式裡添加 🔸|+grid 使复數的圖片排成一行, e.g. ![[*.jpg|+grid]] 。或在YAML种輸入 ❗cssclass：img-grid❗最好安装 Contextual Typography 插件实現更好的並排效果
     type: heading
     level: 4
     collapsed: false
   -
     id: img-grid
     title:  Enable global image grid
-    title.zh: 开启全局图片横排显示
+    title.zh: 啟用全局圖片横排顯示
     description: Enable the Contextual Typography plugin to control side-by-side images via blank lines
-    description.zh:  开启后，不需要在笔记上方声明cssclass：img-grid，通过图片空行控制是否并排
+    description.zh:  啟用後，不需要在筆記上方声明cssclass：img-grid，通过圖片空行控制是否並排
     type: class-toggle
     default: false
   -
     id: loading-page-style-folder
     title: 2.3.14 Loading page
-    title.zh: 2.3.14 加载页面
+    title.zh: 2.3.14 加载頁面
     type: heading
     level: 3
     collapsed: true
@@ -3524,19 +3524,19 @@ settings:
     default: default-loading-page
     options:
       -
-        label: Default Loading Page
+        label: 預設載入頁面
         value: default-loading-page
       -
-        label: Shapes
+        label: 形狀
         value: loading-page-style-default
       -
-        label: Custom Text
+        label: 自訂文字
         value: loading-custom-text
       -
         label: Default Text w/ Icons Before and After
         value: loading-add-icons
       -
-        label: Cat (GIF)
+        label: 貓咪（GIF）
         value: loading-animation-cat
       -
         label: Adding Image or Animation (GIF)
@@ -3557,13 +3557,13 @@ settings:
   -
     id: loading-diy-text
     title: Custom text
-    title.zh: 自定义文字
+    title.zh: 自訂文字
     type: variable-text
     default: "'快乐摸鱼又一天，人生还剩多少天？'"
   -
     id: font-loading-text
     title: Font family of custom text
-    title.zh: 字体
+    title.zh: 字型
     type: variable-text
     default: var(--font-monospace-theme)
   -
@@ -3588,7 +3588,7 @@ settings:
   -
     id: loading-text-moving-style
     title: Moving style
-    title.zh: 移动效果
+    title.zh: 移動效果
     type: class-toggle
     default: false
   -
@@ -3600,7 +3600,7 @@ settings:
   -
     id: loading-text-color-changing-style
     title: Color-changing style
-    title.zh: 变色效果
+    title.zh: 變色效果
     type: class-toggle
     default: false
   -
@@ -3670,56 +3670,56 @@ settings:
   -
     id: loading-shape-with-custom-high-contrast-bg
     title: High contrast background
-    title.zh: 高对比度背景
+    title.zh: 高對比度背景
     type: class-toggle
     default: false
   -
     id: tag-color-settings
     title: 2.3.15 Tags
-    title.zh: 2.3.15 标签 (#Tag)
+    title.zh: 2.3.15 標籤 (#Tag)
     type: heading
     level: 3
     collapsed: true
   -
     id: tag-click
     title: Cancel click the tag to trigger auto-jump
-    title.zh: 取消实时预览模式下点击标签自动跳转
+    title.zh: 取消实時预览模式下点击標籤自動跳转
     type: class-toggle
     default: false
     description: You can jump by clicking on the # marks in the tags
-    description.zh: 可以通过点击标签中的#号跳转
+    description.zh: 可以通过点击標籤中的#號跳转
   -
     id: head-tag-style
     title: Label superscript in the header
-    title.zh: 标题中的标签上标样式
+    title.zh: 標題中的標籤上標样式
     type: class-toggle
     default: false
-    description.zh: 标题出现标签自动上标，也可以用<sup></sup> 或者<sub></sub>包裹实现不一样的样式。
+    description.zh: 標題出現標籤自動上標，也可以用<sup></sup> 或<sub></sub>包裹实現不一样的样式。
   -
     id: tag-style-option
     title: Tag Style
-    title.zh: 标签样式
+    title.zh: 標籤样式
     type: class-select
     allowEmpty: false
     default: tag-default
     options:
       -
-        label: Rainbow tag
+        label: 彩虹標籤
         value: rainbow-tag
       -
         label: Rainbow tag alt (No influence on emojis)
         value: rainbow-tag-no-filter
       -
-        label: Outlined
+        label: 外框
         value: tag-pill-outlined
       -
-        label: Clear
+        label: 清除
         value: tag-clear-style
       -
-        label: Obsidian default
+        label: Obsidian 預設
         value: tag-default
       -
-        label: Customised colorful tag
+        label: 自訂彩色標籤
         value: colorful-tag-bt
   -
     id: customised-colorful-tag
@@ -3784,13 +3784,13 @@ settings:
   -
     id: tag-border-width
     title: Tag border width
-    title.zh: 标签边框宽度
+    title.zh: 標籤邊框寬度
     type: variable-text
     default: 1px
   -
     id: setting-menu-option-panes-settings
     title: 2.3.16 Setting, Menu, Option panes
-    title.zh: 2.3.16 设置、菜单、选项面板
+    title.zh: 2.3.16 設定、菜单、選項面板
     type: heading
     level: 3
     collapsed: true
@@ -3802,10 +3802,10 @@ settings:
     default: setting-style-traditional
     options:
       -
-        label: Frosted Glass
+        label: 毛玻璃
         value: setting-default-frosted-glass
       -
-        label: Traditional
+        label: 傳統
         value: setting-style-traditional
       -
         label: Translucent (only for setting panel)
@@ -3813,20 +3813,20 @@ settings:
   -
     id: titlebar-settings
     title: 2.3.17 Titlebar style
-    title.zh: 2.3.17 标题栏样式
+    title.zh: 2.3.17 標題欄样式
     type: heading
     level: 3
     collapsed: true
   -
     id: bt-colorful-titlebar
     title: Colorful titlebar
-    title.zh: 开启顶部多彩标题栏样式
+    title.zh: 啟用顶部多彩標題欄样式
     type: class-toggle
     default: false
   -
     id: background-titlebar-inner
     title: Titlebar background color
-    title.zh: 标题栏背景颜色
+    title.zh: 標題欄背景顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -3835,33 +3835,33 @@ settings:
   -
     id: titlebar-close-button
     title: Titlebar close button
-    title.zh: Ob标题栏关闭按钮
+    title.zh: Ob標題欄關閉按钮
     type: class-select
     allowEmpty: false
     default: default-titlebar
     options:
       -
-        label: Default
+        label: 預設
         value: default-titlebar
       -
-        label: Reversal
+        label: 反轉
         value: reversal-titlebar
   -
     id: hide-titlebar-text
     title: Hide text in title bar
-    title.zh: 隐藏Obsidian标题栏中的文字
+    title.zh: 隱藏Obsidian標題欄中的文字
     type: class-toggle
     default: false
   -
     id: hide-titlebar-close-btn
     title: Auto-hide title bar close button
-    title.zh: 自动隐藏关闭按钮
+    title.zh: 自動隱藏關閉按钮
     type: class-toggle
     default: false
   -
     id: outline-settings
     title: 2.3.18 Outline
-    title.zh: 2.3.18 侧边栏大纲
+    title.zh: 2.3.18 側邊欄大纲
     type: heading
     level: 3
     collapsed: true
@@ -3874,7 +3874,7 @@ settings:
     default: default-outline-style
     options:
       -
-        label: Default
+        label: 預設
         value: default-outline-style
       -
         label: Logseq
@@ -3882,7 +3882,7 @@ settings:
   -
     id: nowrap-outline
     title: Nowrap
-    title.zh: 不换行
+    title.zh: 不換行
     type: class-toggle
     default: false
   -
@@ -3901,31 +3901,31 @@ settings:
     default: default-prompt-style
     options:
       -
-        label: Default
+        label: 預設
         value: default-prompt-style
       -
-        label: Fancy prompt 1
+        label: 樣式提示框 1
         value: fancy-prompt-1
       -
-        label: Slide Up Large
+        label: 大型向上滑入
         value: slideUpLarge
       -
-        label: Quick Scale Down
+        label: 快速縮小
         value: quickScaleDown
       -
-        label: Blow Up Modal
+        label: 放大彈出視窗
         value: blowUpModal
       -
-        label: Road Runner In
+        label: 快速滑入
         value: roadRunnerIn
       -
-        label: Road Runner Out
+        label: 快速滑出
         value: roadRunnerOut
       -
-        label: Unfold In
+        label: 展開進入
         value: unfoldIn
       -
-        label: Pop-swirl
+        label: 彈出旋轉
         value: pop-swirl
   -
     id: stack-settings
@@ -3942,17 +3942,17 @@ settings:
     default: stack-tab-text-ori-mixed
     options:
       -
-        label: Default
+        label: 預設
         value: default-stack-text-ori-style
       -
-        label: Mixed orientation
+        label: 混合方向
         value: stack-tab-text-ori-mixed
   -
     id: stack-tabs-background-blur-depth
     title: stack tabs background blur radius
-    title.zh: 堆叠模式下笔记背景模糊程度
+    title.zh: 堆叠模式下筆記背景模糊程度
     description: To adjust the radius of blur
-    description.zh: 调整背景模糊程度
+    description.zh: 調整背景模糊程度
     type: variable-number-slider
     default: 40
     format: px
@@ -3973,16 +3973,16 @@ settings:
     default: default-tab
     options:
       -
-        label: Default
+        label: 預設
         value: default-tab
       -
-        label: Underline
+        label: 底線
         value: underline-tab-style
       -
-        label: Safari-style
+        label: Safari 風格
         value: safari-tab-style
       -
-        label: Transparent-style
+        label: 透明風格
         value: transparent-tab-style
   -
     id: mermaid-styles
@@ -3993,7 +3993,7 @@ settings:
   -
     id: resizable-mermaid
     title: Resizable mermaid in reading mode
-    title.zh: 阅读模式可调整mermaid大小
+    title.zh: 閱讀模式可調整mermaid大小
     type: class-toggle
     default: false
   -
@@ -4006,16 +4006,16 @@ settings:
   -
     id: canvas-card-focus-mode
     title: Canvas card focus mode (Unavailable)
-    title.zh: 开启Canvas聚焦模式 （不可用）
+    title.zh: 啟用Canvas聚焦模式 （不可用）
     description: clicking on a card will highlight all cards and lines of the same color on the canvas When turned on
-    description.zh: 开启后 点击卡片会突出显示画布上所有相同颜色的卡片和线条
+    description.zh: 啟用後 点击卡片会突出顯示画布上所有相同顏色的卡片和線條
     type: class-toggle
     default: false
     addCommand: true
   -
     id: zoom-multiplier
     title: Canvas card size for "Zoom to selection"
-    title.zh: “聚焦”时卡片大小
+    title.zh: “聚焦”時卡片大小
     type: variable-number-slider
     default: 1
     min: 0.5
@@ -4024,7 +4024,7 @@ settings:
   -
     id: canvas-card-text-middle
     title: Canvas card text center align
-    title.zh: 卡片文字默认居中
+    title.zh: 卡片文字預設居中
     type: class-toggle
     default: false
   -
@@ -4039,27 +4039,27 @@ settings:
   -
     id: canvas-workplace-background-heading
     title: 2.3.23.1 canvas workplace background settings
-    title.zh: 2.3.23.1 canvas页面背景设置
+    title.zh: 2.3.23.1 canvas頁面背景設定
     type: heading
     level: 4
     collapsed: true
   -
     id: toggle-canvas-grid
     title: Toggle canvas grid
-    title.zh: 关闭Canvas网格显示
+    title.zh: 關閉Canvas網格顯示
     type: class-toggle
     default: false
   -
     id: canvas-workplace-background
     title: Toggle canvas workplace background
-    title.zh: 关闭Canvas工作区背景
-    description.zh: 如果开启了1.2.1工作页面背景，编辑画板也会带有背景，这里可以关闭画板背景
+    title.zh: 關閉Canvas工作區背景
+    description.zh: 如果啟用了1.2.1工作區頁面背景，编辑画板也会带有背景，這裡可以關閉画板背景
     type: class-toggle
     default: false
   -
     id: canvas-background
     title: Custom canvas background color
-    title.zh: 自定义canvas背景色
+    title.zh: 自訂canvas背景色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -4068,7 +4068,7 @@ settings:
   -
     id: tab-stack-folder
     title: 2.3.24 Tab stack
-    title.zh: 2.3.24 堆叠标签页
+    title.zh: 2.3.24 堆叠標籤頁
     type: heading
     level: 3
     collapsed: true
@@ -4094,7 +4094,7 @@ settings:
   -
     id: text-highlight
     title: Highlight text color
-    title.zh: 高亮文本颜色
+    title.zh: 高亮文本顏色
     description: ==XXXXX== color
     type: variable-themed-color
     opacity: true
@@ -4110,18 +4110,18 @@ settings:
     default: bt-default-highlight
     options:
       -
-        label: Default
+        label: 預設
         value: bt-default-highlight
       -
-        label: All rounded corners (@Mon & @TheGodOfKing)
+        label: 全部圓角（@Mon 與 @TheGodOfKing）
         value: all-rounded-corners-highlight
       -
-        label: No rounded corners
+        label: 無圓角
         value: no-rounded-corners-highlight
   -
     id: highlight-bg-color-head
     title: Highlight background color
-    title.zh: 高亮背景颜色
+    title.zh: 高亮背景顏色
     type: heading
     level: 4
     collapsed: true
@@ -4129,7 +4129,7 @@ settings:
     id: text-highlight-bg-h-light
     title: Hue (Light mode)
     description: To adjust Hue
-    description.zh: 调整颜色 明亮模式
+    description.zh: 調整顏色 明亮模式
     type: variable-number-slider
     default: 34
     min: 0
@@ -4139,7 +4139,7 @@ settings:
     id: text-highlight-bg-s-light
     title: Saturation (Light mode)
     description: To adjust Saturation
-    description.zh: 调整饱和度 明亮模式
+    description.zh: 調整飽和度 明亮模式
     type: variable-number-slider
     default: 100
     min: 0
@@ -4150,7 +4150,7 @@ settings:
     id: text-highlight-bg-l-light
     title: Lightness (Light mode)
     description: To adjust Lightness
-    description.zh: 调整亮度 明亮模式
+    description.zh: 調整亮度 明亮模式
     type: variable-number-slider
     default: 80
     min: 0
@@ -4161,7 +4161,7 @@ settings:
     id: text-highlight-bg-a-light
     title: Opacity (Light mode)
     description: To adjust Alpha
-    description.zh: 调整透明度（Alpha）明亮模式
+    description.zh: 調整透明度（Alpha）明亮模式
     type: variable-number-slider
     default: 0.80
     min: 0
@@ -4171,7 +4171,7 @@ settings:
     id: text-highlight-bg-h-dark
     title: Hue (Dark mode)
     description: To adjust Hue
-    description.zh: 调整颜色 黑暗模式
+    description.zh: 調整顏色 黑暗模式
     type: variable-number-slider
     default: 57
     min: 0
@@ -4181,7 +4181,7 @@ settings:
     id: text-highlight-bg-s-dark
     title: Saturation (Dark mode)
     description: To adjust Saturation
-    description.zh: 调整饱和度 黑暗模式
+    description.zh: 調整飽和度 黑暗模式
     type: variable-number-slider
     default: 40
     min: 0
@@ -4192,7 +4192,7 @@ settings:
     id: text-highlight-bg-l-dark
     title: Lightness (Dark mode)
     description: To adjust Lightness
-    description.zh: 调整亮度 黑暗模式
+    description.zh: 調整亮度 黑暗模式
     type: variable-number-slider
     default: 38
     min: 0
@@ -4203,7 +4203,7 @@ settings:
     id: text-highlight-bg-a-dark
     title: Opacity (Dark mode)
     description: To adjust Alpha
-    description.zh: 调整透明度（Alpha）黑暗模式
+    description.zh: 調整透明度（Alpha）黑暗模式
     type: variable-number-slider
     default: 0.55
     min: 0
@@ -4212,22 +4212,22 @@ settings:
   -
     id: colorful-highlight-head
     title: Colorful highlight setting
-    title.zh:  多彩高亮背景颜色
+    title.zh:  多彩高亮背景顏色
     type: heading
     level: 4
     collapsed: true
   -
     id: remove-colorful-highlight-bg
     title: Deactivate colorful-highlight
-    title.zh: 取消多彩高亮颜色
+    title.zh: 取消多彩高亮顏色
     description: In this theme, *==xxx==*, **==xxx==** and ***==xxx==*** possese different background colors by default, active this option to cancel it. Even with this option actived, you can still type "cssclass：colorful-highlight" into yaml to make the colorful-highlight style available to individual documents
-    description.zh: 当前主题下，*==xxx==*, **==xxx==** and ***==xxx==*** 默认情况下具有不同高亮背景色，激活该选项以取消。即使取消了该功能，你依旧可以在yaml中键入"cssclass：colorful-highlight"，使单个文档激活多彩高亮功能
+    description.zh: 目前主题下，*==xxx==*, **==xxx==** and ***==xxx==*** 預設情况下具有不同高亮背景色，激活该選項以取消。即使取消了该功能，你依旧可以在yaml中键入"cssclass：colorful-highlight"，使单個文档激活多彩高亮功能
     type: class-toggle
     default: false
   -
     id: bg-color-highlight-1
     title: Highlight background color Plus 1 (*==xx==*)
-    title.zh: 高亮颜色 Plus 1 (*==xx==*)
+    title.zh: 高亮顏色 Plus 1 (*==xx==*)
     type: variable-themed-color
     opacity: true
     format: hex
@@ -4236,7 +4236,7 @@ settings:
   -
     id: color-highlight-1
     title: Highlight text color Plus 1 (*==xx==*)
-    title.zh: 高亮文字颜色 Plus 1 (*==xx==*)
+    title.zh: 高亮文字顏色 Plus 1 (*==xx==*)
     type: variable-themed-color
     opacity: true
     format: hex
@@ -4247,13 +4247,13 @@ settings:
     title: Font weight of highlight text Plus 1 (*==xx==*)
     title.zh: 字重 Plus 1 (*==xx==*)
     description: Can type normal, bold, lighter or bolder to change the font weight
-    description.zh: 可以输入 normal, bold, lighter 或者 bolder 去改变字重
+    description.zh: 可以輸入 normal, bold, lighter 或 bolder 去改變字重
     type: variable-text
     default: normal
   -
     id: bg-color-highlight-2
     title: Highlight background color Plus 2 (**==xx==**)
-    title.zh: 高亮颜色 Plus 2 (**==xx==**)
+    title.zh: 高亮顏色 Plus 2 (**==xx==**)
     type: variable-themed-color
     opacity: true
     format: hex
@@ -4262,7 +4262,7 @@ settings:
   -
     id: color-highlight-2
     title: Highlight text color Plus 2 (**==xx==**)
-    title.zh: 高亮文字颜色 Plus 2 (**==xx==**)
+    title.zh: 高亮文字顏色 Plus 2 (**==xx==**)
     type: variable-themed-color
     opacity: true
     format: hex
@@ -4273,13 +4273,13 @@ settings:
     title: Font weight of highlight text Plus 2 (**==xx==**)
     title.zh: 字重 Plus 2 (**==xx==**)
     description: Can type normal, bold, lighter or bolder to change the font weight
-    description.zh: 可以输入 normal, bold, lighter 或者 bolder 去改变字重
+    description.zh: 可以輸入 normal, bold, lighter 或 bolder 去改變字重
     type: variable-text
     default: normal
   -
     id: bg-color-highlight-3
     title: Highlight background color Plus 3 (***==xx==***)
-    title.zh: 高亮颜色 Plus 3 (***==xx==***)
+    title.zh: 高亮顏色 Plus 3 (***==xx==***)
     type: variable-themed-color
     opacity: true
     format: hex
@@ -4288,7 +4288,7 @@ settings:
   -
     id: color-highlight-3
     title: Highlight text color Plus 3 (***==xx==***)
-    title.zh: 高亮文字颜色 Plus 3 (***==xx==***)
+    title.zh: 高亮文字顏色 Plus 3 (***==xx==***)
     type: variable-themed-color
     opacity: true
     format: hex
@@ -4299,7 +4299,7 @@ settings:
     title: Font weight of highlight text Plus 3 (***==xx==***)
     title.zh: 字重 Plus 3 (***==xx==***)
     description: Can type normal, bold, lighter or bolder to change the font weight
-    description.zh: 可以输入 normal, bold, lighter 或者 bolder 去改变字重
+    description.zh: 可以輸入 normal, bold, lighter 或 bolder 去改變字重
     type: variable-text
     default: normal
   -
@@ -4322,7 +4322,7 @@ settings:
   -
     id: popover-width-factor
     title: Popover width
-    title.zh: 弹窗宽度
+    title.zh: 弹窗寬度
     type: variable-number-slider
     default: 1
     min: 0.5
@@ -4331,7 +4331,7 @@ settings:
   -
     id: popover-height-factor
     title: Popover height
-    title.zh: 弹窗宽度
+    title.zh: 弹窗寬度
     type: variable-number-slider
     default: 1
     min: 0.5
@@ -4362,41 +4362,41 @@ settings:
   -
     id: admonition-bg-color-same
     title:  The same as the title color
-    title.zh: 背景色与标题色一致
-    description.zh: Obsidian 默认callout样式
+    title.zh: 背景色與標題色一致
+    description.zh: Obsidian 預設callout样式
     type: class-toggle
     default: false
   -
     id: callout-style-settings
     title: callout style settings
-    title.zh: Callout 外观样式设置
+    title.zh: Callout 外观样式設定
     type: class-select
     allowEmpty: false
     default: admonition-bg-color-same
     options:
       -
-        label: Default
+        label: 預設
         value: admonition-bg-color-same
       -
-        label: Traditional
+        label: 傳統
         value: traditional-callout-style
       -
-        label: Border
+        label: 邊框
         value: border-callout-style
       -
-        label: Shade
+        label: 陰影
         value: shade-callout-style
   -
     id: full-width-callout
     title: Full-width layout for callout & admonition
-    title.zh: callout和ad块全宽显示
-    description.zh: 不收缩减栏宽影响，全宽显示callout块
+    title.zh: callout和ad块全寬顯示
+    description.zh: 不收缩减欄寬影响，全寬顯示callout块
     type: class-toggle
     default: false
   -
     id: style-options-for-admonition-plugin
     title: Admonition special style support
-    title.zh: 是否开启Admonition特别样式支持
+    title.zh: 是否啟用Admonition特别样式支持
     type: class-toggle
     default: true
     description : 目前支持ad类型：blank 全透明框🔸def definition🔸thm theorem🔸lem lemma🔸cor corollary🔸pro proposition 🔸hibox  自动隐藏框🔸col2 col3 col4内容分多栏🔸kanban 伪看板🔸table 表格单行全部显示❗使用方法❗下面以thm类型为例，在admonition插件的设置页面中，类型填 thm，标题填 定理，图标选择hand-point-right，颜色自己选比如浅绿色，添加成功后，在正文中使用代码块```ad-thm 即可激活。其他类型以此类推。
@@ -4409,7 +4409,7 @@ settings:
   -
     id: toggle-calendar-shadow
     title: Toggle shadow of current date
-    title.zh: 开启日历中当前日期的阴影
+    title.zh: 啟用日历中目前日期的阴影
     type: class-toggle
     default: false
   -
@@ -4426,7 +4426,7 @@ settings:
     default: style-options-for-calendar-plugin-default
     options:
       -
-        label: Default
+        label: 預設
         value: style-options-for-calendar-plugin-default
       -
         label: Style 1
@@ -4443,7 +4443,7 @@ settings:
   -
     id: rainbow-checklist
     title: Rainbow checklist
-    title.zh: 彩虹色条目
+    title.zh: 彩虹色條目
     type: class-toggle
     default: false
   -
@@ -4460,7 +4460,7 @@ settings:
     default: style-options-for-kanban-plugin-static-default
     options:
       -
-        label: Default
+        label: 預設
         value: style-options-for-kanban-plugin-static-default
       -
         label: All color (instead of images in light mode)
@@ -4472,10 +4472,10 @@ settings:
         label: All image-2 abstract
         value: style-options-for-kanban-plugin-static-all-image-two
       -
-        label: Plain
+        label: 簡潔
         value: style-options-for-kanban-plugin-static-plain
       -
-        label: Little color
+        label: 少量色彩
         value: style-options-for-kanban-plugin-static-little-color
   -
     id: style-options-for-kanban-plugin-dynamic
@@ -4485,7 +4485,7 @@ settings:
     default: style-options-for-kanban-plugin-dynamic-default
     options:
       -
-        label: None
+        label: 無
         value: style-options-for-kanban-plugin-dynamic-default
       -
         label: Neon-1
@@ -4505,7 +4505,7 @@ settings:
   -
     id: style-options-for-buttons-plugin
     title: Buttons special style support
-    title.zh: 是否开启Buttons特别样式支持
+    title.zh: 是否啟用Buttons特别样式支持
     type: class-toggle
     default: true
     description : 目前内置class：🔸circle_btn 圆形按钮🔸blank 透明按钮🔸grad_button渐变按钮🟣g_purple 紫色🔵g_blue蓝色🟢g_green 绿色💚g_lightgreen 浅绿🟡g_yellow黄色
@@ -4533,7 +4533,7 @@ settings:
         label: Pac-man
         value: dataview-list-style-pacman
       -
-        label: Normal
+        label: 一般
         value: dataview-list-style-normal
   -
     id: style-options-for-dataview-table-plugin-heading
@@ -4550,29 +4550,29 @@ settings:
     default: default-dvtable
     options:
       -
-        label: Defaut table
+        label: 預設表格
         value: default-dvtable
       -
-        label: Wrapped table (break all)
+        label: 自動換行表格（所有內容皆可斷行）
         value: wrapped-dvtable
       -
-        label: Non-wrapped table (limited cell width)
+        label: 不換行表格（限制儲存格寬度）
         value: no-wrapped-dvtable-cell
       -
-        label: Non-wrapped table
+        label: 不換行表格
         value: no-wrapped-dvtable
   -
     id: auto-serial-number-dvtable
     title: Automatically add serial numbers to tables
-    title.zh: Dataview表格自动添加序号
+    title.zh: Dataview表格自動添加序號
     type: class-toggle
     default: false
   -
     id: full-width-dvtable
     title: Full-width dvtable display
-    title.zh: dataview表格全宽显示
+    title.zh: dataview表格全寬顯示
     description: for Reading View, require Contextual Typography plugin
-    description.zh: 阅读模式下，实现效果需要安装Contextual Typography插件
+    description.zh: 閱讀模式下，实現效果需要安装Contextual Typography插件
     type: class-toggle
     default: false
   -
@@ -4592,13 +4592,13 @@ settings:
     description: Wechat options is for ’titleMode：all‘ ，chat options is for  ‘titleMode：first’
     options:
       -
-        label: Default
+        label: 預設
         value: dialogue-style-default
       -
-        label: Wechat
+        label: 微信
         value: dialogue-style-wechat
       -
-        label: Chat
+        label: 聊天
         value: dialogue-style-chat
   -
     id: style-options-for-Thino-plugin-heading
@@ -4617,31 +4617,31 @@ settings:
   -
     id: memos-inputbox
     title: Put input box to bottom
-    title.zh: PC端memos输入框置于页面底部
+    title.zh: PC端memos輸入框置于頁面底部
     type: class-toggle
     default: false
   -
     id: memos-hide-header
     title: hider Thino header
-    title.zh: 隐藏thino 视图的头部
+    title.zh: 隱藏thino 视圖的標題列
     type: class-toggle
     default: false
   -
     id: memos-scroll
     title: add Thino list scroll
-    title.zh: 列表 瀑布流模式下给thino 增加一个滚动条
+    title.zh: 清單 瀑布流模式下给thino 增加一個滚動條
     type: class-toggle
     default: false
   -
     id: hider-memos-modern-banner
     title: hide thino modern moment banner
-    title.zh: 隐藏Thino modern 主题下的动态视图的banner
+    title.zh: 隱藏Thino modern 主题下的動态视圖的banner
     type: class-toggle
     default: false
   -
     id: memos-banner-gradient
     title: moment banner gradient
-    title.zh: 动态视图的banner 渐变显示
+    title.zh: 動态视圖的banner 渐變顯示
     type: class-toggle
     default: true
   -
@@ -4664,7 +4664,7 @@ settings:
   -
     id: thino-view-background
     title: custom thino background
-    title.zh: 自定义Thino背景
+    title.zh: 自訂Thino背景
     type: class-select
     allowEmpty: false
     default: thino-background-default
@@ -4690,17 +4690,17 @@ settings:
   -
     id: thino-background-light-custom
     title: Custom thino background light (url)
-    title.zh: 自定义Thino背景（亮色模式）
+    title.zh: 自訂Thino背景（亮色模式）
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置在线图片。 
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定線上圖片。 
     type: variable-text
     default: none
   -
     id: thino-background-dark-custom
     title: Custom thino background dark (url)
-    title.zh: 自定义Thino背景（暗色模式）
+    title.zh: 自訂Thino背景（暗色模式）
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置在线图片。 
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定線上圖片。 
     type: variable-text
     default: none
   -
@@ -4722,13 +4722,13 @@ settings:
         label: default
         value: thino-share-default
       -
-        label: Same as workspace background
+        label: 與工作區背景相同
         value: share-thino-with-workspace-background
       -
         label: Same as  thino  background 
         value: share-thino-with-thino-background
       -
-        label: Custom share background
+        label: 自訂分享背景
         value: custom-thino-share-background
   -
     id: share-card-background-opacity-cp
@@ -4742,7 +4742,7 @@ settings:
   -
     id: share-card-background-color
     title: Share Card Background color（Gradient Mode）
-    title.zh: 自定义分享卡片渐变背景颜色（渐变模式生效）
+    title.zh: 自訂分享卡片渐變背景顏色（渐變模式生效）
     type: variable-themed-color
     opacity: true
     format: hsl-split
@@ -4752,14 +4752,14 @@ settings:
     id: share-thino-background-light-custom
     title: Custom thino share background light (url)
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置在线图片。 
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定線上圖片。 
     type: variable-text
     default: none
   -
     id: share-thino-background-dark-custom
     title: Custom thino share background dark (url)
     description: Customise the background image. Use the format in the Default below for an Online image. 
-    description.zh: 需在上方选项种选择Custom，以自定义背景。使用Default内格式设置在线图片。 
+    description.zh: 請先在上方選項种選擇Custom，以自訂背景。請使用 Default 中的格式設定線上圖片。 
     type: variable-text
     default: none
   -
@@ -4772,7 +4772,7 @@ settings:
   -
     id: full-width-backlinks
     title: Full-width backlinks panel display
-    title.zh: 笔记中的反链面板全宽度显示
+    title.zh: 筆記中的反链面板全寬度顯示
     type: class-toggle
     default: false
   -
@@ -4799,15 +4799,15 @@ settings:
     id: notebook-navigator-support
     title: Enable Notebook Navigator support
     title.zh: 适配Notebook Navigator插件
-    description.zh: 使用 Blue Topaz 的语义色、边框和圆角适配 Notebook Navigator；关闭后恢复插件自身默认主题变量，不影响插件设置及用户自定义颜色。
+    description.zh: 使用 Blue Topaz 的语义色、邊框和圓角适配 Notebook Navigator；關閉後恢复插件自身預設主题變量，不影響插件設定及用户自訂顏色。
     type: class-toggle
     default: true
   -
     id: build-in-style-folder
     title: 4. Built-in style intro
-    title.zh: 4. 内置样式介绍
+    title.zh: 4. 內建样式介绍
     description: There are some built-in CSS classes that should be manually declared in the YAML area. Details refer to the TIPS demo vault for Blue Topaz on Github.
-    description.zh: 主题内置css类，手动在文档YAML区域进行cssclass声明，详细用法可以参考主题tips库，可以在主题QQ群（社区）获取。
+    description.zh: 主题內建css類，手動在文档YAML區域进行cssclass声明，详细用法可以参考主题tips库，可以在主题QQ群（社區）获取。
     type: heading
     level: 1
     collapsed: true
@@ -4819,19 +4819,19 @@ settings:
     level: 2
     collapsed: false
     description:  ❗cssclass：kanban❗ A kind of kanban-liked style for unordered lists. (Adapted from Spectrum theme by @Wiktoria Mielcarek)
-    description.zh:  ❗cssclass：kanban❗ 实现类似看板样式并排显示，只对无序列表生效。改自Spectrum theme by @Wiktoria Mielcarek
+    description.zh:  ❗cssclass：kanban❗ 实現類似看板样式並排顯示，只对无序清單生效。改自Spectrum theme by @Wiktoria Mielcarek
   -
     id: simple-p-kanban
     title: Simple pseudo-kanban
     title.zh: 单色伪看板
     description: Remove colors of pseudo-kanban
-    description.zh: 移除伪看板头部颜色
+    description.zh: 移除伪看板標題列顏色
     type: class-toggle
     default: false
   -
     id: remove-shadow-p-kanban
     title: Remove shadow of pseudo-kanban
-    title.zh: 移除伪看板触发阴影
+    title.zh: 移除伪看板觸發阴影
     type: class-toggle
     default: false
   -
@@ -4916,7 +4916,7 @@ settings:
   -
     id: p-kanban-card-color-1
     title: pseudo-kanban-card subitem color
-    title.zh: 伪看板子项背景色
+    title.zh: 伪看板子項背景色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -4925,7 +4925,7 @@ settings:
   -
     id: p-kanban-border-color
     title: pseudo-kanban-border color
-    title.zh: 伪看板边框颜色
+    title.zh: 伪看板邊框顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -4934,52 +4934,52 @@ settings:
   -
     id: built-in-style-code-wrap
     title:  Code Wrap
-    title.zh: 代码行自动换行 code-wrap
+    title.zh: 代码行自動換行 code-wrap
     type: heading
     level: 2
     collapsed: true
-    description.zh:  ❗cssclass：code-wrap❗实现代码块中的代码行自动换行。
+    description.zh:  ❗cssclass：code-wrap❗实現代码块中的代码行自動換行。
     description:  ❗cssclass：code-wrap❗ Can be used to wrap code in code blocks for individual .md file
   -
     id: built-in-style-inline-list
     title:  List in a horizontal row (inline list)
-    title.zh: 行内列表 inline-list
+    title.zh: 行內清單 inline-list
     type: heading
     level: 2
     collapsed: true
-    description.zh:  ❗cssclass：inline-list❗列表项横向排布。
+    description.zh:  ❗cssclass：inline-list❗清單項横向排布。
     description:  ❗cssclass：inline-list❗ To make the list show in a horizontal row. Meanwhile, it makes the list show inline which can be used with inline images (like ![[xxx.jpg|inlineR]])
   -
     id: built-in-style-img-grid
     title:  Image grid
-    title.zh: 图片自适应横排显示 img-grid
+    title.zh: 圖片自适应横排顯示 img-grid
     type: heading
     level: 2
     collapsed: true
-    description.zh:  ❗cssclass：img-grid❗实现图片类似网格一样自适应横排显示。也可以使用类似格式单独调整![[obsidian_image.png|inl|100]]  (adapted from https://github.com/iEchoxu/obsidian_orange/blob/main/.obsidian/snippets/image-grid.css)
+    description.zh:  ❗cssclass：img-grid❗实現圖片類似網格一样自适应横排顯示。也可以使用類似格式單獨調整![[obsidian_image.png|inl|100]]  (adapted from https://github.com/iEchoxu/obsidian_orange/blob/main/.obsidian/snippets/image-grid.css)
     description: ❗cssclass：img-grid❗ To make images arrange in a grid in the preview mode. (adapted from https://github.com/iEchoxu/obsidian_orange/blob/main/.obsidian/snippets/image-grid.css)
   -
     id: built-in-style-matrix
     title: Eisenhower matrix
-    title.zh: 表格四象图分布 matrix
+    title.zh: 表格四象圖分布 matrix
     type: heading
     level: 2
     collapsed: true
     description:  ❗cssclass：matrix❗ Usage https://forum.obsidian.md/t/theme-spectrum-version-1-0-0-and-resise-graphs-controls/12688/34 (Adapted from Spectrum theme by @Wiktoria Mielcarek)
-    description.zh:  ❗cssclass：matrix❗ 实现N*2表格四象限分布。表格内容使用![[XXX]]引入 见 https://forum.obsidian.md/t/theme-spectrum-version-1-0-0-and-resise-graphs-controls/12688/34。改自Spectrum theme by @Wiktoria Mielcarek
+    description.zh:  ❗cssclass：matrix❗ 实現N*2表格四象限分布。表格內容使用![[XXX]]引入 见 https://forum.obsidian.md/t/theme-spectrum-version-1-0-0-and-resise-graphs-controls/12688/34。改自Spectrum theme by @Wiktoria Mielcarek
   -
     id: built-in-style-full-width
     title: full-width layout
-    title.zh: 全宽显示元素 (i.e. wide-dataview, wide-table, wide-callout and wide-backlinks)
+    title.zh: 全寬顯示元素 (i.e. wide-dataview, wide-table, wide-callout and wide-backlinks)
     type: heading
     level: 2
     collapsed: true
     description:  ❗cssclass：fullwidth  wide-dataview wide-table wide-callout  wide-backlinks❗ (Adapted from https://github.com/efemkay @ Faiz Khuzaimah)
-    description.zh:  ❗cssclass：fullwidth wide-dataview wide-table wide-callout  wide-backlinks❗ 分别实现整页，dv表格 md表格 callout  反链面板全宽度布局。改自https://github.com/efemkay @ Faiz Khuzaimah
+    description.zh:  ❗cssclass：fullwidth wide-dataview wide-table wide-callout  wide-backlinks❗ 分別实現整頁，dv表格 md表格 callout  反链面板全寬度布局。改自https://github.com/efemkay @ Faiz Khuzaimah
   -
     id: topaz-community
     title: Supported by Topaz Community 😁
-    title.zh: 感谢Topaz社区支持😁，欢迎来访，QQ群:908688452
+    title.zh: 感谢Topaz社區支持😁，欢迎来访，QQ群:908688452
     type: heading
     level: 1
     collapsed: false
@@ -5004,7 +5004,7 @@ settings:
   -
     id: code-header-theme
     title: Codebox highlighting
-    title.zh: 代码框高亮语法设置
+    title.zh: 代码框高亮语法設定
     type: heading
     level: 1
     collapsed: false
@@ -5020,7 +5020,7 @@ settings:
         label: bt-default
         value: code-theme-bt-default
       -
-        label: Solarized Light
+        label: Solarized 淺色
         value: code-theme-solarized-light
       -
         label: Material Palenight
@@ -5029,7 +5029,7 @@ settings:
         label: Dracula
         value: code-theme-dracula
       -
-        label: Gruvbox Dark
+        label: Gruvbox 深色
         value: code-theme-Gruvbox-dark
       -
         label: monokai
@@ -5038,25 +5038,25 @@ settings:
         label: sublime
         value: code-theme-sublime
       -
-        label: Custom
+        label: 自訂
         value: code-theme-custom
   -
     id: code-style-settings
     title: Codebox style settings
-    title.zh: 代码框样式设置
+    title.zh: 代码框样式設定
     type: heading
     level: 1
     collapsed: true
   -
     id: mute-code-indent-line
     title: Mute codebox indent line
-    title.zh: 取消代码块缩进参考线
+    title.zh: 取消代码块缩进参考線
     type: class-toggle
     default: false
   -
     id: code-line-number
     title: Code box showing line numbers (Editing mode)
-    title.zh: 代码显示行号 （编辑模式）
+    title.zh: 代码顯示行號 （编辑模式）
     description: csslass declares code-line-number to be available for the current document
     description.zh:  csslass 声明code-line-number 可对单篇note生效
     type: class-toggle
@@ -5064,27 +5064,27 @@ settings:
   -
     id: whole-code-wrap
     title: Code wrap (Reading mode)
-    title.zh: 代码换行 （阅读模式）
+    title.zh: 代码換行 （閱讀模式）
     type: class-toggle
     default: true
     addCommand: true
   -
     id: remove-language-type
     title: Toggle showing types of code languages
-    title.zh: 移除阅读模式下代码名称
+    title.zh: 移除閱讀模式下代码名称
     type: class-toggle
     default: false
   -
     id: nowrap-edit-codebox
     title: Non-wrap Codebox (Live preview)
-    title.zh: 代码不换行 （Live preview）
+    title.zh: 代码不換行 （Live preview）
     type: class-toggle
     default: false
     addCommand: true
   -
     id: letter-space-code
     title: Letter spacing for code
-    title.zh: 代码字间距
+    title.zh: 代码字間距
     type: variable-number-slider
     default: 0
     min: 0
@@ -5098,10 +5098,10 @@ settings:
     default: codebox-default-style
     options:
       -
-        label: Default
+        label: 預設
         value: codebox-default-style
       -
-        label: Frosted Glass
+        label: 毛玻璃
         value: codebox-frosted-glass
   -
     id: blur-codebox-frosted-glass
@@ -5115,7 +5115,7 @@ settings:
   -
     id: code-background-colors
     title: Codebox highlighting background colors
-    title.zh: 代码框高亮背景色设置
+    title.zh: 代码框高亮背景色設定
     type: heading
     level: 1
     collapsed: true
@@ -5131,13 +5131,13 @@ settings:
   -
     id: muted-code-activeline-bg
     title: Mute codebox active line
-    title.zh: 取消代码块当前行高亮
+    title.zh: 取消代码块目前行高亮
     type: class-toggle
     default: false
   -
     id: code-active-line-background-color
     title: Codebox active line background color
-    title.zh: 代码块当前行背景色
+    title.zh: 代码块目前行背景色
     type: variable-themed-color
     format: hex
     opacity: true
@@ -5146,7 +5146,7 @@ settings:
   -
     id: code-selection-background
     title: Codebox selection line background color
-    title.zh: 代码块选中背景色
+    title.zh: 代码块選取背景色
     type: variable-themed-color
     format: hex
     opacity: true
@@ -5155,14 +5155,14 @@ settings:
   -
     id: code-block-colors
     title: Custom codebox syntax highlighting colors
-    title.zh: 自定义语法高亮颜色
+    title.zh: 自訂语法高亮顏色
     type: heading
     level: 1
     collapsed: true
   -
     id: code-normal
     title: Code block normal color
-    description.zh: 代码框普通字体颜色
+    description.zh: 代码框普通字型顏色
     type: variable-themed-color
     format: hex
     opacity: true
@@ -5329,7 +5329,7 @@ settings:
   -
     id: codeblock-folder
     title: Inline code
-    title.zh: 行内代码
+    title.zh: 行內代码
     type: heading
     level: 1
     collapsed: true
@@ -5344,7 +5344,7 @@ settings:
   -
     id: text-color-code
     title: Inline code color
-    title.zh: 行内代码颜色
+    title.zh: 行內代码顏色
     type: variable-themed-color
     opacity: true
     format: hex
@@ -5353,7 +5353,7 @@ settings:
   -
     id: font-weight-inline-code
     title: Font weight of inline code
-    title.zh: 行内代码字重
+    title.zh: 行內代码字重
     type: variable-text
     default: bold
 */
